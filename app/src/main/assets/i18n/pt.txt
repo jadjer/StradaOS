@@ -2002,3 +2002,28 @@ Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemo
 Descarga oficial	Download oficial
 StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	O StradaOS é grátis. Baixe só pelo GitHub ou pelo nosso site
 StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	O StradaOS é grátis e não é vendido. As únicas fontes oficiais são o GitHub (github.com/lordnordic-debug/StradaOS) e o nosso site:
+
+# Motohoras
+Motohoras	Horas de motor
+Motohoras acumuladas	Horas de motor acumuladas
+Con OBD: solo con el motor en marcha. Sin OBD: mientras la pantalla está encendida	Com OBD: só com o motor ligado. Sem OBD: enquanto a tela estiver ligada
+Contando con el escáner OBD (motor en marcha)	Contando com o scanner OBD (motor ligado)
+Escáner conectado: motor apagado	Scanner conectado: motor desligado
+Contando por pantalla encendida (sin OBD en vivo)	Contando pela tela ligada (sem OBD ao vivo)
+En pausa	Em pausa
+Motohoras del vehículo	Horas de motor do veículo
+Por horas de motor	Por horas de motor
+¿Cada cuántas horas de motor?	A cada quantas horas de motor?
+¿A cuántas horas de motor fue el último cambio?	Com quantas horas de motor foi a última troca?
+¿A cuántas horas de motor fue la última vez?	Com quantas horas de motor foi a última vez?
+Motohoras al hacer el cambio	Horas de motor na troca
+Motohoras al hacerlo	Horas de motor ao fazer
+¿Cada cuánto cambias el aceite?	De quanto em quanto você troca o óleo?
+Último cambio (km)	Última troca (km)
+Último cambio (horas)	Última troca (horas)
+Motohoras cuando se hizo	Horas de motor quando foi feito
+Cómo se cuentan	Como são contadas
+Avisa por kilómetros, motohoras o lo que llegue primero	Avisa por quilômetros, horas de motor ou o que chegar primeiro
+Filtros, bujías, frenos, correa, SOAT… Avisa por kilómetros, motohoras, por tiempo o lo que llegue primero	Filtros, velas, freios, correia, seguro… Avisa por quilômetros, horas de motor, tempo ou o que chegar primeiro
+Puedes avisar por kilómetros, por motohoras (tiempo con el motor en marcha) o por lo que llegue primero. Las motohoras se suman con el escáner OBD o, si no hay escáner, mientras la pantalla está encendida.	Você pode avisar por quilômetros, por horas de motor (tempo com o motor ligado) ou o que chegar primeiro. As horas de motor somam com o scanner OBD ou, sem scanner, enquanto a tela está ligada.
+Ya toca el cambio de aceite (cada {}). Motohoras: {}.	Já é hora de trocar o óleo (a cada {}). Horas de motor: {}.

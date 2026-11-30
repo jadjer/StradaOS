@@ -2012,3 +2012,28 @@ Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemo
 Descarga oficial	Официальная загрузка
 StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS — бесплатная система. Скачивайте её только с GitHub или с нашего сайта.
 StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS — бесплатный продукт, не предназначенный для продажи. Единственные официальные источники — это GitHub (github.com/lordnordic-debug/StradaOS) и наш веб-сайт:
+
+# Motohoras / моточасы
+Motohoras	Моточасы
+Motohoras acumuladas	Накопленные моточасы
+Con OBD: solo con el motor en marcha. Sin OBD: mientras la pantalla está encendida	С OBD: только при работающем двигателе. Без OBD: пока включён экран
+Contando con el escáner OBD (motor en marcha)	Считается по сканеру OBD (двигатель работает)
+Escáner conectado: motor apagado	Сканер подключён: двигатель выключен
+Contando por pantalla encendida (sin OBD en vivo)	Считается по включённому экрану (нет живого OBD)
+En pausa	На паузе
+Motohoras del vehículo	Моточасы автомобиля
+Por horas de motor	По моточасам
+¿Cada cuántas horas de motor?	Через сколько моточасов?
+¿A cuántas horas de motor fue el último cambio?	На каких моточасах была последняя замена?
+¿A cuántas horas de motor fue la última vez?	На каких моточасах было в последний раз?
+Motohoras al hacer el cambio	Моточасы при замене масла
+Motohoras al hacerlo	Моточасы при выполнении
+¿Cada cuánto cambias el aceite?	Как часто менять масло?
+Último cambio (km)	Последняя замена (км)
+Último cambio (horas)	Последняя замена (часы)
+Motohoras cuando se hizo	Моточасы на момент выполнения
+Cómo se cuentan	Как считаются
+Avisa por kilómetros, motohoras o lo que llegue primero	Напоминает по пробегу, моточасам или по тому, что наступит раньше
+Filtros, bujías, frenos, correa, SOAT… Avisa por kilómetros, motohoras, por tiempo o lo que llegue primero	Фильтры, свечи, тормоза, ремень, страховка… Напоминает по пробегу, моточасам, времени или по тому, что раньше
+Puedes avisar por kilómetros, por motohoras (tiempo con el motor en marcha) o por lo que llegue primero. Las motohoras se suman con el escáner OBD o, si no hay escáner, mientras la pantalla está encendida.	Можно напоминать по пробегу, по моточасам (время работы двигателя) или по тому, что раньше. Моточасы копятся со сканером OBD или, без сканера, пока включён экран.
+Ya toca el cambio de aceite (cada {}). Motohoras: {}.	Пора менять масло (каждые {}). Моточасы: {}.
