@@ -117,7 +117,7 @@ CarPlay necesita un chip de autenticación de Apple dentro del equipo, así que 
 Entendido	Понятно
 Elegir app	Выбрать приложение
 Volver al inicio	Вернуться на главный экран
-Tu vehículo	Ваш автомобиль
+Tu vehículo	Мой автомобиль
 Apariencia	Оформление
 Conexión	Подключение
 Accesos y apps	Ярлыки и приложения
@@ -2031,11 +2031,15 @@ Ver más	Подробнее
 StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS — бесплатный продукт, не предназначенный для продажи. Скачивайте его только с GitHub или с нашего сайта.
 StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS — бесплатный продукт, не предназначенный для продажи. Единственные официальные источники — это GitHub (github.com/lordnordic-debug/StradaOS) и наш веб-сайт:
 km/h	км/ч
+ km/h	 км/ч
 mph	миль/ч
+ mph	 миль/ч
 km	км
 mi	мили
-12h	12ч
-24h	24ч
+12 h	12 ч
+24 h	24 ч
 1,5 s	1.5 с
 2,5 s	2.5 с
 4 s	4 с
+Prueba: usar también el auto simulado	Тест: симулируемый автомобиль
+Solo en StradaOS Prueba. Elige «Auto simulado» en Conexión y mira el inicio	Только в пробной версии StradaOS. Выберите «» в разделе Подключение и наблюдайте за процессом запуска.
