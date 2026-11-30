@@ -1,13 +1,4 @@
 # StradaOS · traducción ru (русский). Formato: español<TAB>traducción. Ver I18n.java.
-km/h	км/ч
-mph	миль/ч
-km	км
-mi	мили
-12h	12ч
-24h-24ч
-1,5 s	1.5 c
-2,5 s	2.5 с
-4 s	4 с
 Radio	Радио
 Cámara	Камера
 Archivos	Файлы
@@ -241,17 +232,17 @@ Nombres de avisos (broadcast) de otros equipos	Названия широкове
 Configurados	Задано
 Acciones de aviso extra (separadas por coma)	Действия дополнительных сообщений (через запятую)
 Ajustes del equipo	Настройки головного устройства
-Los ajustes de la pantalla (los de la marca si los tiene)	Настройки экрана (фирменные, если есть)
+Los ajustes de la pantalla (los de la marca si los tiene)	Настройки головного устройства (фирменные, если есть)
 Asistente de configuración inicial	Мастер первоначальной настройки
 Nombre, vehículo, color y foto	Имя, автомобиль, цвет и фото
 Compatibilidad	Совместимость
-Qué funciona en esta pantalla	Что работает на этом экране
+Qué funciona en esta pantalla	Что работает на этом головном устройстве
 Cada función, desde qué Android sirve y su estado aquí	Каждая функция: нужная версия Android и её состояние здесь
 Soporte	Поддержка
 Exportar diagnóstico	Экспорт диагностики
 Guarda información de las apps de audio en la memoria interna	Сохраняет сведения о приложениях аудио во внутреннюю память
-Esta pantalla:	Этот экран:
-Ojo: la pantalla dice Android {}, pero por dentro es {}.	Внимание: экран показывает Android {}, но внутри — {}.
+Esta pantalla:	Это головное устройство:
+Ojo: la pantalla dice Android {}, pero por dentro es {}.	Внимание: головное устройство показывает Android {}, но внутри — {}.
 Requiere:	Требуется:
 Aquí:	Здесь:
 Inicio, mapa, clima, velocímetro	Главная, карта, погода, спидометр
@@ -276,7 +267,7 @@ Android 4.1+ · cable USB	Android 4.1+ · кабель USB
 Open Headunit instalado	Open Headunit установлено
 falta instalar Open Headunit	Open Headunit ещё не установлено
 Android Auto / CarPlay de la pantalla	Android Auto / CarPlay самого головного устройства
-Si la pantalla lo trae	Если есть на экране
+Si la pantalla lo trae	Если есть на головном устройстве
 no detectado	не обнаружено
 Pantalla con CarPlay o adaptador USB	Головное устройство с CarPlay или адаптер USB
 Mapa con internet seguro (TLS 1.2)	Карта через защищённое соединение (TLS 1.2)
@@ -290,7 +281,7 @@ Borrar	Очистить
 Registro borrado	Журнал очищен
 Gratis y de código abierto. Una nueva vida para las pantallas Android del carro.	Бесплатно и с открытым кодом. Вторая жизнь для Android-устройств в автомобиле.
 Versión	Версия
-Android de la pantalla	Android экрана
+Android de la pantalla	Android головного устройства
 Real: {} · ver qué funciona aquí	Фактически: {} · посмотреть, что работает здесь
 Cierres inesperados o bloqueos de StradaOS en esta pantalla	Неожиданные закрытия или зависания StradaOS на этом устройстве
 Sin fallos	Без сбоев
@@ -428,7 +419,7 @@ Sin permiso de ubicación · toca aquí	Нет доступа к геолока�
 Ubicación apagada · toca aquí	Геолокация выключена · нажмите здесь
 Sin señal GPS · toca aquí	Нет сигнала GPS · нажмите здесь
 Versión de prueba	Тестовая версия
-Simular pantalla	Имитация экрана
+Simular pantalla	Имитация головного устройства
 Para probar otros tamaños en una tablet o celular	Чтобы проверить другие размеры на планшете или телефоне
 Real	Реальный
 Aceite	Масло
@@ -869,7 +860,7 @@ No se pudo guardar la copia	Не удалось сохранить копию
 Esa memoria no dejó escribir el archivo. Prueba con otra memoria o con «Elegir otra carpeta…».	Этот накопитель не позволил записать файл. Попробуйте другой или «Выбрать другую папку…».
 Copia guardada	Копия сохранена
 Se guardó en:	Сохранено в:
-Al restablecer la pantalla de fábrica también se puede borrar su memoria: guarda otra copia en una USB para tenerla a salvo.	При сбросе головного устройства к заводским настройкам его память тоже может быть стерта: сохраните ещё одну копию на USB-накопитель, чтобы она была в безопасности.
+Al restablecer la pantalla de fábrica también se puede borrar su memoria: guarda otra copia en una USB para tenerla a salvo.	При сбросе головного устройства к заводским настройкам его память тоже может быть стёрта: сохраните ещё одну копию на USB-накопитель, чтобы она была в безопасности.
 No se pudo leer el archivo	Не удалось прочитать файл
 Buscando copias…	Поиск копий…
 No se encontró ninguna copia	Копии не найдены
@@ -1226,7 +1217,7 @@ Medida por la pantalla; no necesita la caja CAN	Измеряется голов�
 Temperatura exterior	Температура снаружи
 Del sensor del carro; necesita la caja CAN	С датчика автомобиля; нужен CAN-бокс
 pantalla FYT detectada: elígela en Tu vehículo → Equipo	Обнаружено головное устройство FYT: выберите его в разделе Ваш автомобиль → Головное устройство
-esta pantalla no informa las luces	Это головное устройство не показывает индикаторы
+esta pantalla no informa las luces	Это головное устройство не передаёт данные о включении фар
 # OBD-II (PR #42, Jaacern)
 Vehículo	Автомобиль
 Monitor del vehículo	Монитор автомобиля
@@ -1590,11 +1581,11 @@ Qué se envía	Что отправляется
 Solo el código, el vehículo que escribas y los datos del motor de ese momento; nunca tu ubicación. Las respuestas se guardan en la pantalla	Только код, введённый вами автомобиль и данные двигателя на тот момент; никогда ваше местоположение. Ответы сохраняются на головном устройстве
 Tu vehículo (para la IA)	Ваш автомобиль (для ИИ)
 Marca, modelo, año, motor y caja	Марка, модель, год, двигатель и коробка передач
-Identifica tu auto de forma única. Apagado por defecto	Однозначно определяет ваш авто. По умолчанию выключено
+Identifica tu auto de forma única. Apagado por defecto	Однозначно определяет ваш автомобиль. По умолчанию выключено
 Probar	Проверить
 Pregunta por un código de ejemplo	Спросить про пример кода
 Motor	Двигатель
-Para calcular el consumo en motores sin sensor MAF	Для расчёта расхода на двигателях без датчика MAF
+Para calcular el consumo en motores sin sensor MAF	Для расчёта расхода в двигателях без датчика MAF
 Automático casi siempre; fuerza uno si el escáner no lo detecta	Почти всегда автоматически; задайте вручную, если сканер не определяет
 Panel del vehículo	Панель авто
 Lado del panel	Сторона панели
@@ -1634,7 +1625,7 @@ Revisa nivel y estado del aceite: el variador funciona con presión de aceite. S
 Revisa nivel y estado del aceite. Si sigue, revisar la válvula OCV y la cadena de distribución.	Проверьте уровень и состояние масла. Если сохраняется, проверьте клапан OCV и цепь ГРМ.
 Árbol de levas de escape adelantado más de lo esperado.	Слишком раннее положение выпускного распредвала.
 Revisa nivel y estado del aceite. Si sigue, revisar la válvula OCV de escape.	Проверьте уровень и состояние масла. Если сохраняется, проверьте клапан OCV выпуска.
-La posición del cigüeñal y del árbol de levas no coinciden.	Положения коленвала и распредвала не совпадают.
+La posición del cigüeñal y del árbol de levas no coinciden.	Положение коленвала и распредвала не совпадает.
 Puede ser la cadena de distribución estirada o saltada. Evita exigir el motor y llévalo al taller pronto.	Возможно, растянулась или перескочила цепь ГРМ. Не нагружайте двигатель и скоро отвезите в сервис.
 El sensor de flujo de aire (MAF) marca fuera de lo esperado.	Датчик массового расхода воздуха (MAF) показывает вне нормы.
 Revisa el filtro de aire y que no haya mangueras sueltas después del sensor. Limpiar el MAF con limpiador especial.	Проверьте воздушный фильтр и отсутствие ослабших шлангов после датчика. Чистите MAF специальным очистителем.
@@ -1807,7 +1798,7 @@ Con el escáner conectado, el inicio muestra la velocidad del carro en vez de la
 Escáner por cable USB	Сканер по USB-кабелю
 Cable ELM327 USB (chips CH340, FTDI, PL2303 o CP2102)	USB-кабель ELM327 (чипы CH340, FTDI, PL2303 или CP2102)
 Bluetooth emparejado, Wi-Fi (IP y puerto), cable USB o un auto simulado para probar	Сопряжённый Bluetooth, Wi-Fi (IP и порт), USB-кабель или имитация автомобиля для тестов
-No veo ningún escáner USB conectado. Conecta el cable ELM327 USB a la pantalla (si hace falta, con un adaptador OTG), enchúfalo en el conector OBD con el contacto puesto y vuelve a intentar. Sirven los cables con chip CH340, FTDI, PL2303 o CP2102.	Не вижу подключённого USB-сканера. Подключите USB-кабель ELM327 к экрану (при необходимости через адаптер OTG), вставьте его в разъём OBD при включённом зажигании и повторите попытку. Подходят кабели с чипом CH340, FTDI, PL2303 или CP2102.
+No veo ningún escáner USB conectado. Conecta el cable ELM327 USB a la pantalla (si hace falta, con un adaptador OTG), enchúfalo en el conector OBD con el contacto puesto y vuelve a intentar. Sirven los cables con chip CH340, FTDI, PL2303 o CP2102.	Не вижу подключённого USB-сканера. Подключите USB-кабель ELM327 к головному устройству (при необходимости через адаптер OTG), вставьте его в разъём OBD при включённом зажигании и повторите попытку. Подходят кабели с чипом CH340, FTDI, PL2303 или CP2102.
 No veo el cable USB del escáner: revisa que esté conectado	Не вижу USB-кабеля сканера: проверьте, что он подключён
 Falta el permiso para usar el cable USB: acéptalo en la pantalla	Нет разрешения на использование USB-кабеля: разрешите его на головном устройстве
 El cable USB no responde como un escáner ELM327	USB-кабель не отвечает как сканер ELM327
@@ -1890,14 +1881,14 @@ No se puede reproducir aquí	Здесь это воспроизвести нел
 Buscando videos en la memoria y las USB…	Поиск видео в памяти головного устройства и на USB-накопителях…
 No hay videos. Copia videos (MP4 o MKV) a la memoria o a una USB, o elige la carpeta en Ajustes → Mapa y clima.	Видео отсутствуют. Скопируйте видеофайлы (в формате MP4 или MKV) в память устройства или на USB-накопитель либо выберите соответствующую папку в разделе «Настройки» → «Карта и погода».
 Ver en pantalla completa	Смотреть в полноэкранном режиме
-No hay una app de video para la pantalla completa	Нет видео-приложения для полноэкранного режима
+No hay una app de video para la pantalla completa	Нет видеоприложения для полноэкранного режима
 ¿Quieres seguir viendo el video?	Хотите продолжить просмотр видео?
 Imagen en pausa mientras manejas · el audio sigue	Изображение приостановлено во время движения — звук продолжает воспроизводиться
 Solo se muestra con el carro detenido	Отображается только тогда, когда автомобиль остановлен
 Sin GPS ni escáner no se sabe si el carro va andando	Без GPS или сканера невозможно определить, движется ли автомобиль.
 Elegir video	Выберите видео
 Cuidado al manejar	Будьте осторожны за рулём
-Mantén la vista en el camino. Ver video mientras manejas es peligroso y en muchos países está prohibido. Si sigues, lo haces bajo tu responsabilidad.	Следите за дорогой. Просмотр видео во время вождения опасен и во многих странах является незаконным. Если вы продолжите, то делаете это на свой страх и риск.
+Mantén la vista en el camino. Ver video mientras manejas es peligroso y en muchos países está prohibido. Si sigues, lo haces bajo tu responsabilidad.	Следите за дорогой. Просмотр видео во время вождения опасен и во многих странах запрещён. Если вы продолжите, то делаете это на свой страх и риск.
 Seguir viendo	Продолжить просмотр
 Almacenamientos	Накопители
 No hay videos en esta carpeta	В этом каталоге нет видео
@@ -1923,7 +1914,7 @@ se leen con el video detenido	читайте при остановленном �
 la pantalla no tiene decodificador	в головном устройстве нет декодера
 pide más de lo que decodifica la pantalla	запрашивает больше, чем головное устройство способно декодировать
 No compatible con esta pantalla	Несовместимо с этим головным устройством
-Conviértelo a H.264 de 720p o 1080p horizontal, a 30 cuadros por segundo	Преобразуйте это в формат H.264 с разрешением 720p или 1080p (горизонтальная ориентация) и частотой 30 кадров в секунду.
+Conviértelo a H.264 de 720p o 1080p horizontal, a 30 cuadros por segundo	Конвертируйте видео в формат H.264 с разрешением 720p или 1080p (горизонтальная ориентация) и частотой 30 кадров в секунду.
 Sin miniatura	Нет миниатюры
 Leer varios datos por consulta	Считывание нескольких значений за один запрос
 Tu escáner no lo entiende: StradaOS lee de a un dato. Actívalo para volver a probar	Ваш сканер это не поддерживает: StradaOS считывает по одному значению за раз. Включите его и попробуйте снова
@@ -1934,7 +1925,7 @@ Enorme	Огромный
 Buscar carátulas en internet	Найти обложку альбома в интернете
 Si la canción llega sin carátula (p. ej. por Bluetooth), la busca en MusicBrainz y Cover Art Archive y, si no está, en iTunes o Deezer. Solo se envían el título y el artista	Если трек приходит без обложки (например, по Bluetooth), она ищется в MusicBrainz и Cover Art Archive, а если её там нет — в iTunes или Deezer. Отправляются только название и исполнитель
 Borrar carátulas guardadas	Удалить сохранённые обложки альбомов
-Las que se bajaron de internet y se guardaron en el equipo	Обложки, загруженные из интернета и сохраненные на этом устройстве
+Las que se bajaron de internet y se guardaron en el equipo	Обложки, загруженные из интернета и сохранённые на этом устройстве
 Carátulas borradas	Обложки удалены
 Probando…	Тестирование…
 Probar la búsqueda de carátulas	Проверить поиск обложек
@@ -1966,7 +1957,7 @@ detectada	обнаружено
 ¿Dónde guardar el archivo?	Куда следует сохранить файл?
 No se pudo exportar	Не удалось экспортировать
 No se pudo guardar el archivo	Не удалось сохранить файл
-Adjunta ese archivo .zip en tu reporte de GitHub (o en el mensaje donde te lo pidieron). Si pesa más de 25 MB, súbelo a Google Drive y comparte el enlace.	Прикрепите этот .zip-файл к своему отчету на GitHub (или к сообщению, в котором его запросили). Если его размер превышает 25 МБ, загрузите его на Google Диск и поделитесь ссылкой.
+Adjunta ese archivo .zip en tu reporte de GitHub (o en el mensaje donde te lo pidieron). Si pesa más de 25 MB, súbelo a Google Drive y comparte el enlace.	Прикрепите этот .zip-файл к своему отчёту на GitHub (или к сообщению, в котором его запросили). Если его размер превышает 25 МБ, загрузите его на Google Диск и поделитесь ссылкой.
 Exportación lista	Экспорт завершён
 Tarjetas sobrias en tres columnas con tu color de acento: el reproductor alto con la carátula grande (se esconde hacia un lado y el mapa se agranda), el mapa con la ciudad, la hora en grande, el clima de los próximos días y el próximo mantenimiento con tres accesos a tus apps. La barra de apps va abajo o a un costado.	Строгие карточки в три колонки с вашим цветом акцента: высокий плеер с крупной обложкой (сдвигается в сторону, увеличивая карту), карта с городом, крупные часы, погода на ближайшие дни, следующее ТО и 3 ярлыка приложений. Панель приложений — снизу или сбоку.
 Acceso directo	Ярлык
@@ -1991,7 +1982,7 @@ Toca un ícono para cambiarlo. Mejor una imagen PNG cuadrada con fondo transpare
 Ícono original	Исходный значок
 Elige la imagen	Выберите изображение
 Buscando imágenes…	Поиск изображений…
-Abriendo la imagen…	Изображение открывается…
+Abriendo la imagen…	Открытие изображения…
 No encontré imágenes (.png/.jpg). Cópialas a la memoria USB o a Download.	Изображения (.png/.jpg) не найдены. Скопируйте их на USB-накопитель или в папку Download.
 No se pudo guardar el ícono	Не удалось сохранить значок
 # 2.41: отдельный режим карты (#86), блок обслуживания (#87) и воспроизведение при запуске (#60)
@@ -2018,7 +2009,7 @@ Con {} las tarjetas tienen un lugar fijo	В теме {} у карточек фи
 {} siempre muestra tu vehículo	{} всегда показывает ваш автомобиль
 {} no tiene tarjeta del vehículo	В теме {} нет карточки автомобиля
 {} tiene su propio velocímetro	У темы {} свой спидометр
-Con {} se navega con «Ir a…» del mapa	В теме {} навигация через «Куда…» на карте
+Con {} se navega con «Ir a…» del mapa	В теме {} навигация через «Перейти к…» на карте
 La barra de {} no tiene espacio para los nombres	На панели {} нет места для названий
 {} tiene su propia tarjeta de mantenimientos	У темы {} своя карточка обслуживания
 Tema en uso: {}	Текущая тема: {}
@@ -2031,11 +2022,20 @@ Del lado del conductor (volante a la derecha: Derecha)	Со стороны во�
 Con {}, Muy grande y Enorme se ven como Grande	В теме {} «Очень крупные» и «Огромные» выглядят как «Крупные»
 Botones del mapa	Кнопки карты
 Ajustes de {}	Настройки {}
-Pantalla	Экран
+Pantalla	Головное устройство
 Tu carro	Ваш автомобиль
 Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de StradaOS siguen siendo gratis.	Aurora и Cobalto бесплатны. Остальные открываются пожертвованием 5 USD или 8 USD за две темы. Все функции StradaOS остаются бесплатными.
 Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de StradaOS siguen siendo gratis.	Aurora и Cobalto бесплатны. Остальные открываются пожертвованием. Все функции StradaOS остаются бесплатными.
 Quitar	Убрать
 Ver más	Подробнее
-StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS — бесплатная система. Скачивайте её только с GitHub или с нашего сайта.
+StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS — бесплатный продукт, не предназначенный для продажи. Скачивайте его только с GitHub или с нашего сайта.
 StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS — бесплатный продукт, не предназначенный для продажи. Единственные официальные источники — это GitHub (github.com/lordnordic-debug/StradaOS) и наш веб-сайт:
+km/h	км/ч
+mph	миль/ч
+km	км
+mi	мили
+12h	12ч
+24h	24ч
+1,5 s	1.5 с
+2,5 s	2.5 с
+4 s	4 с
