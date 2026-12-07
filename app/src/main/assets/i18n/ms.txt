@@ -93,7 +93,7 @@ Quitar la foto	Buang gambar
 Elegir foto	Pilih gambar
 Foto del vehículo	Gambar kenderaan
 ¿De dónde sacamos la foto?	Dari mana ambil gambar?
-Consejo: usa una foto del carro de lado o de frente con fondo liso (blanco, gris o cielo). El fondo se quita solo.	Petua: guna gambar kereta dari sisi atau depan dengan latar polos (putih, kelabu atau langit). Latar akan dibuang sendiri.
+Consejo: usa una foto del carro de lado o de frente. Se usa tal cual, así que se ve mejor recortada (PNG sin fondo) o con un fondo liso.	Petua: guna gambar kereta dari sisi atau depan. Ia digunakan seadanya, jadi lebih cantik jika dipotong (PNG tanpa latar) atau berlatar polos.
 Memoria / USB	Storan / USB
 Galería	Galeri
 Elige la foto	Pilih gambar
@@ -2066,3 +2066,188 @@ Clima, velocidad y accesos directos al lado del video	Cuaca, kelajuan dan pintas
 Pasar el sonido al Bluetooth	Tukar bunyi ke Bluetooth
 Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	Apabila telefon bersambung, buka «Audio Bluetooth» sebentar supaya bunyi keluar melalui kereta
 Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	Semasa memandu, gunakan skrin telefon hanya untuk peta, muzik dan panggilan. Jangan tonton video atau bermain permainan: ia berbahaya dan dilarang di banyak negara.
+Atrás	Kembali
+Inicio	Utama
+Recientes	Terkini
+Actualiza StradaOS Link para tocar el celular desde aquí	Kemas kini StradaOS Link untuk mengawal telefon dari sini
+Tu celular necesita Android 7 o más nuevo para tocarlo desde aquí	Telefon anda perlu Android 7 atau lebih baharu untuk dikawal dari sini
+Para tocar el celular desde aquí, activa el control táctil en StradaOS Link	Untuk mengawal telefon dari sini, hidupkan kawalan sentuh dalam StradaOS Link
+Girar el celular	Putar telefon
+Para girar el celular desde aquí, permite «Mostrar sobre otras apps» en StradaOS Link	Untuk memutar telefon dari sini, benarkan «Papar di atas apl lain» dalam StradaOS Link
+Celular en horizontal: las apps que solo funcionan en vertical pueden verse raras	Telefon dalam landskap: apl yang hanya berfungsi dalam potret mungkin kelihatan pelik
+Celular como estaba	Telefon seperti tadi
+Sin celular	Tiada telefon
+Fondo de Mirage Glass	Kertas dinding Mirage Glass
+Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	Ia kelihatan di sebalik kaca. Pilih yang disertakan atau imej anda sendiri.
+Líquido	Cecair
+Boreal	Boreal
+Océano	Lautan
+Dunas	Bukit pasir
+Neón	Neon
+Bosque	Hutan
+Tu imagen	Imej anda
+Memoria o USB	Memori atau USB
+Elegir imagen…	Pilih imej…
+Vidrio	Kaca
+Suave	Lembut
+Fuerte	Kuat
+Oscurecer el fondo	Gelapkan latar
+Un poco	Sedikit
+Fondo	Kertas dinding
+Detrás del vidrio. También tocando sostenido un espacio libre del inicio	Di sebalik kaca. Juga dengan menekan lama ruang kosong di skrin utama
+Ventana del celular	Tetingkap telefon
+Sin celular conectado muestra el mapa en vivo	Tanpa telefon disambung ia menunjukkan peta langsung
+Con {} la ventana muestra el mapa o tu celular	Dalam {} tetingkap menunjukkan peta atau telefon anda
+Máx	Maks
+Mín	Min
+Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de StradaOS Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.	Kad kaca di atas kertas dinding pilihan anda (9 disertakan atau imej anda sendiri). Tetingkap telefon StradaOS Link berada di satu sisi dan, tanpa telefon, menunjukkan peta langsung. Masa, cuaca, meter kelajuan dalam tiga gaya dan pemain dengan kulit album di sebalik kaca. Tekan lama ruang kosong pada kertas dinding untuk menukarnya.
+Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de StradaOS siguen siendo gratis.	Aurora dan Cobalto percuma. Yang lain dibeli sekali sahaja di Google Play. Semua ciri StradaOS kekal percuma.
+StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	StradaOS adalah percuma. Muat turun hanya dari Google Play, GitHub atau laman web kami
+Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:	Sumber rasmi StradaOS hanyalah Google Play, GitHub (github.com/lordnordic-debug/StradaOS) dan laman web kami. Ini StradaOS di Google Play:
+Si te gusta usar StradaOS, dale una estrella en GitHub.	Jika anda suka StradaOS, beri bintang di GitHub.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	Untuk memasangnya, buka «{}» dengan pengurus fail skrin.
+Agregar carpeta…	Tambah folder…
+Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	Pilih folder video anda (dalam memori atau pada USB) di Tetapan → Peta & cuaca → Folder video.
+Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	Ketik untuk memilih folder video anda (dalam memori atau pada USB)
+No se pudo abrir la carpeta	Tidak dapat membuka folder
+Restaurar compras de Google Play	Pulihkan pembelian Google Play
+Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	Pembayaran anda belum selesai. Apabila Google mengesahkannya, tema dibuka sendiri.
+Revisar ahora	Semak sekarang
+Conectando con Google Play…	Menyambung ke Google Play…
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Beli {} sekali sahaja dengan Google Play. Ia milik anda selamanya di semua skrin dan telefon dengan akaun Google anda.
+Todas las funciones de StradaOS siguen siendo gratis.	Semua ciri StradaOS kekal percuma.
+Comprar · {}	Beli · {}
+Comprar	Beli
+Restaurar compras	Pulihkan pembelian
+Pago pendiente	Pembayaran belum selesai
+{} es tuyo. Gracias por apoyar StradaOS.	{} milik anda. Terima kasih kerana menyokong StradaOS.
+Buscando tus compras en Google Play…	Mencari pembelian anda di Google Play…
+No encontramos temas comprados con esta cuenta de Google.	Tiada tema yang dibeli dengan akaun Google ini.
+Listo: tienes 1 tema comprado.	Selesai: anda ada 1 tema yang dibeli.
+Listo: tienes {} temas comprados.	Selesai: anda ada {} tema yang dibeli.
+Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Tema ini belum dijual di Google Play. Cuba lagi nanti.
+No hay conexión con Google Play. Revisa el internet e inténtalo de nuevo.	Tiada sambungan ke Google Play. Semak internet dan cuba lagi.
+Google Play no está disponible en este dispositivo o en esta cuenta. Abre Play Store, inicia sesión y vuelve a intentarlo.	Google Play tidak tersedia pada peranti atau akaun ini. Buka Play Store, log masuk dan cuba lagi.
+Google Play no pudo completar la compra. Inténtalo de nuevo; no se te cobró nada.	Google Play tidak dapat melengkapkan pembelian. Cuba lagi; anda tidak dicaj.
+Detalle	Butiran
+En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	Pada telefon Android anda (5 atau lebih baharu): imbas kod atau cari di Google Play.
+Quitar una carpeta…	Buang folder…
+StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.	StradaOS tidak akan melihat video dalam folder ini lagi. Video tidak dipadam.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	Skrin ini tiada Android Auto terbina dalam.\n\nPasang aplikasi «Open Headunit»: ada di Google Play dan juga percuma di halaman GitHubnya. Kemudian sambungkan telefon dengan kabel USB.
+Ver la página	Lihat halaman
+Descárgala e instálala en esta pantalla.	Muat turun dan pasang pada skrin ini.
+Guarda información de las apps de audio en la carpeta Download	Menyimpan maklumat aplikasi audio dalam folder Download
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/StradaOS	Setiap kali anda menukar sesuatu, satu salinan dikemas kini dalam folder Download/StradaOS
+Estado de la luz del motor y monitores	Status lampu enjin dan monitor
+Estado del sistema de combustible	Status sistem bahan api
+Carga del motor (%)	Beban enjin (%)
+Temperatura del refrigerante (°C)	Suhu penyejuk (°C)
+Corrección corta de mezcla, banco 1 (%)	Pelarasan bahan api jangka pendek, bank 1 (%)
+Corrección larga de mezcla, banco 1 (%)	Pelarasan bahan api jangka panjang, bank 1 (%)
+Corrección corta de mezcla, banco 2 (%)	Pelarasan bahan api jangka pendek, bank 2 (%)
+Corrección larga de mezcla, banco 2 (%)	Pelarasan bahan api jangka panjang, bank 2 (%)
+Presión de combustible (kPa)	Tekanan bahan api (kPa)
+Presión del múltiple de admisión MAP (kPa)	Tekanan manifold masukan MAP (kPa)
+Velocidad (km/h)	Kelajuan (km/h)
+Avance del encendido (°)	Pendahuluan pencucuhan (°)
+Temperatura del aire de admisión (°C)	Suhu udara masukan (°C)
+Flujo de aire MAF (g/s)	Aliran udara MAF (g/s)
+Posición del acelerador (%)	Kedudukan pendikit (%)
+Sensores de oxígeno presentes	Sensor oksigen yang ada
+Sensor de oxígeno 1 (banco 1)	Sensor oksigen 1 (bank 1)
+Sensor de oxígeno 2 (banco 1)	Sensor oksigen 2 (bank 1)
+Sensor de oxígeno 3	Sensor oksigen 3
+Sensor de oxígeno 4	Sensor oksigen 4
+Norma OBD del vehículo	Piawaian OBD kenderaan
+Tiempo desde el arranque (s)	Masa sejak enjin dihidupkan (s)
+Distancia con la luz del motor encendida (km)	Jarak dengan lampu enjin menyala (km)
+Presión del riel de combustible (kPa)	Tekanan rel bahan api (kPa)
+Sensor de oxígeno de banda ancha 1	Sensor oksigen jalur lebar 1
+EGR comandada (%)	EGR yang diarahkan (%)
+Purga EVAP comandada (%)	Pembersihan EVAP yang diarahkan (%)
+Nivel de combustible (%)	Paras bahan api (%)
+Arranques desde que se borraron los códigos	Hidupan sejak kod dipadam
+Distancia desde que se borraron los códigos (km)	Jarak sejak kod dipadam (km)
+Presión de vapor EVAP (Pa)	Tekanan wap EVAP (Pa)
+Presión barométrica (kPa)	Tekanan barometrik (kPa)
+Sensor de oxígeno de banda ancha 1 (corriente)	Sensor oksigen jalur lebar 1 (arus)
+Temperatura del catalizador, banco 1 (°C)	Suhu pemangkin, bank 1 (°C)
+Temperatura del catalizador, banco 1 sensor 2 (°C)	Suhu pemangkin, bank 1 sensor 2 (°C)
+Estado de los monitores en este ciclo	Status monitor dalam kitaran ini
+Voltaje del computador (V)	Voltan modul kawalan (V)
+Carga absoluta (%)	Beban mutlak (%)
+Relación aire/combustible comandada	Nisbah udara/bahan api yang diarahkan
+Posición relativa del acelerador (%)	Kedudukan relatif pendikit (%)
+Temperatura exterior (°C)	Suhu luar (°C)
+Posición absoluta del acelerador B (%)	Kedudukan mutlak pendikit B (%)
+Posición del pedal D (%)	Kedudukan pedal D (%)
+Posición del pedal E (%)	Kedudukan pedal E (%)
+Acelerador comandado (%)	Pendikit yang diarahkan (%)
+Tiempo con la luz del motor encendida (min)	Masa dengan lampu enjin menyala (min)
+Tiempo desde que se borraron los códigos (min)	Masa sejak kod dipadam (min)
+Tipo de combustible	Jenis bahan api
+Porcentaje de etanol (%)	Peratusan etanol (%)
+Corrección corta de la sonda O2 secundaria, banco 1 (%)	Pelarasan jangka pendek sensor O2 sekunder, bank 1 (%)
+Corrección larga de la sonda O2 secundaria, banco 1 (%)	Pelarasan jangka panjang sensor O2 sekunder, bank 1 (%)
+Posición relativa del pedal (%)	Kedudukan relatif pedal (%)
+Batería híbrida (%)	Bateri hibrid (%)
+Temperatura del aceite del motor (°C)	Suhu minyak enjin (°C)
+Avance de inyección (°)	Masa suntikan bahan api (°)
+Consumo de combustible (L/h)	Penggunaan bahan api (L/h)
+Torque pedido (%)	Tork yang diminta (%)
+Torque real (%)	Tork sebenar (%)
+Torque de referencia (Nm)	Tork rujukan (Nm)
+Odómetro (km)	Odometer (km)
+%d códigos	%d kod
+lazo abierto (motor frío)	gelung terbuka (enjin sejuk)
+lazo cerrado (normal)	gelung tertutup (normal)
+lazo abierto (carga o freno motor)	gelung terbuka (beban atau brek enjin)
+lazo abierto por falla	gelung terbuka kerana kerosakan
+lazo cerrado con falla de sensor	gelung tertutup dengan kerosakan sensor
+OBD y OBD-II	OBD dan OBD-II
+EOBD (Europa)	EOBD (Eropah)
+EOBD y OBD-II	EOBD dan OBD-II
+EOBD, OBD y OBD-II	EOBD, OBD dan OBD-II
+JOBD (Japón)	JOBD (Jepun)
+tipo	jenis
+Informe OBD-II de StradaOS	Laporan OBD-II StradaOS
+Voltaje en el conector	Voltan pada penyambung
+el auto no lo entrega	kereta tidak memberikannya
+Datos estándar que entrega el auto (modo 01)	Data standard yang diberikan kereta (mod 01)
+sin respuesta	tiada respons
+%d datos estándar.	%d data standard.
+Monitores de emisiones (✓ listo, ✗ incompleto)	Monitor pelepasan (✓ sedia, ✗ belum selesai)
+Información (modo 09)	Maklumat (mod 09)
+PIDs disponibles	PID tersedia
+Calibración	Kalibrasi
+Nombre del computador	Nama ECU
+Datos propios de la marca (crudos)	Data khusus pengeluar (mentah)
+Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compara estos bytes con lo que muestra Torque.	Untuk mencari sesuatu nilai (contohnya suhu minyak gear), bandingkan bait ini dengan apa yang ditunjukkan Torque.
+(El auto no usa CAN: estas lecturas no se prueban en este protocolo.)	(Kereta tidak menggunakan CAN: bacaan ini tidak dicuba dalam protokol ini.)
+motor	enjin
+caja automática	gear automatik
+Falta el permiso «Mostrar sobre otras apps»: toca para darlo	Kebenaran «Paparkan di atas apl lain» tiada: ketik untuk memberikannya
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	Untuk skrin yang sentiasa bermula di menu kilang. Pada Android 10 atau lebih baharu ia meminta «Paparkan di atas apl lain»
+Para pantallas que siempre arrancan en su menú de fábrica	Untuk skrin yang sentiasa bermula di menu kilang
+Volver a StradaOS al tocar Inicio	Kembali ke StradaOS apabila menekan Utama
+Falta activar la Accesibilidad de StradaOS: toca para abrirla	Kebolehcapaian StradaOS belum dihidupkan: ketik untuk membukanya
+Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	Untuk skrin yang kembali ke menu kilang walaupun StradaOS ialah pelancar. Menggunakan Kebolehcapaian StradaOS
+Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.	Sejak Android 10, apl hanya boleh dibuka sendiri semasa dihidupkan jika ia mempunyai kebenaran «Paparkan di atas apl lain». StradaOS menggunakannya hanya untuk itu.\n\nDalam tetingkap yang dibuka, cari StradaOS dan hidupkannya.
+Abrir el ajuste	Buka tetapan
+Esta pantalla no tiene ese ajuste	Skrin ini tiada tetapan itu
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Sesetengah skrin membuka menu kilang semasa dihidupkan atau apabila anda menekan Utama, walaupun StradaOS ialah pelancar. Dengan ini, StradaOS kembali sendiri apabila menu itu muncul.\n\nUntuk melihatnya, Android meminta anda menghidupkan Kebolehcapaian StradaOS («Kulit album Android Auto»). Ia tidak membaca apa yang anda taip dan tidak menyimpan atau menghantar apa-apa. Untuk masuk ke menu kilang: Tetapan → Sistem → Buka pelancar kilang.
+Abrir Accesibilidad	Buka Kebolehcapaian
+Pantalla TW (com.tw.bt): no aplica	Skrin TW (com.tw.bt): tidak berkenaan
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	Skrin TW (com.tw.bt): permintaan {} · mesej {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	Skrin TW (com.tw.bt): permintaan {} · mesej {}, yang terakhir {} s lalu: {}
+botones por el servicio del equipo: {}	butang melalui perkhidmatan unit: {}
+no disponible	tidak tersedia
+sin permiso	tiada kebenaran
+TW: botón {} por el servicio del equipo	TW: butang {} melalui perkhidmatan unit
+siguiente	seterusnya
+anterior	sebelumnya
+play/pausa	main/jeda
+Inicio: apareció {} y se volvió a StradaOS	Utama: {} muncul dan kembali ke StradaOS
+luz encendida	lampu menyala
+luz apagada	lampu padam
+1 código	1 kod

@@ -56,6 +56,27 @@ step() {
   if [ -z "$after" ]; then echo "APP CERRADA tras el paso $tag ($hook)" | tee -a $OUT/CIERRES.txt; adb shell am start -n $ACT >/dev/null; sleep 8; fi
 }
 scroll() { adb shell input swipe 600 520 600 120 400; sleep 1; }
+# toca el primer elemento de la pantalla cuyo texto (o descripción) coincide, sin importar mayúsculas (selectores de Android)
+ui_tap() {
+  adb shell uiautomator dump /data/local/tmp/ui.xml >/dev/null 2>&1
+  adb pull /data/local/tmp/ui.xml /tmp/ui.xml >/dev/null 2>&1
+  local xy=$(python3 - "$1" <<'PY'
+import re, sys
+try: x = open('/tmp/ui.xml', encoding='utf-8').read()
+except Exception: sys.exit()
+pat = re.compile(sys.argv[1], re.I)
+for m in re.finditer(r'<node [^>]*>', x):
+    n = m.group(0)
+    t = re.search(r' text="([^"]*)"', n); d = re.search(r' content-desc="([^"]*)"', n)
+    if (t and pat.fullmatch(t.group(1).strip())) or (d and pat.fullmatch(d.group(1).strip())):
+        b = re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', n)
+        if b:
+            x1, y1, x2, y2 = map(int, b.groups()); print((x1 + x2) // 2, (y1 + y2) // 2); break
+PY
+)
+  if [ -n "$xy" ]; then adb shell input tap $xy; echo "toque «$1» en $xy" >> $OUT/pasos.txt
+  else echo "NO SE ENCONTRÓ «$1» en la pantalla" | tee -a $OUT/pasos.txt; fi
+}
 adb shell am start -n $ACT --es prueba saltar >/dev/null; sleep 30
 step inicio idioma:es 6
 # ════ Parte 1: temas, ajustes y navegación ════
@@ -140,15 +161,17 @@ if part 1; then
   step premium-cards-rep-barra-abajo pref:cards_dock= 4
   step premium-cards-rep-izquierda pref:cards_player= 4
   # ── 2.42: Ajustes según el tema (opciones atenuadas) y Personalización con pestañas ──
-  for t in aurora cobalto faro carbono cards cockpit; do
+  for t in aurora cobalto faro carbono cards cockpit mirage; do
     step "tema-$t" "tema-premium:$t" 6
     step "ajustes-inicio-$t" ajustes:3 4
     scroll; scroll; shot "$(printf %03d $N)-ajustes-inicio-$t-medio"
     step "ajustes-barra-$t" ajustes:4 4
     step "ajustes-mapa-$t" ajustes:7 4
   done
+  step ajustes-propios-mirage ajustes:11 4
   step personalizacion-premium pestana-temas:1 4
   scroll; scroll; shot "$(printf %03d $N)-personalizacion-premium-medio"
+  scroll; scroll; scroll; shot "$(printf %03d $N)-personalizacion-premium-abajo"   # 2.46: la última fila (Mirage Glass sola) completa
   step personalizacion-otro-modo pestana-temas:1:faro 4
   step personalizacion-vertical vista-temas:v 4
   step personalizacion-gratis pestana-temas:0 4
@@ -217,7 +240,7 @@ if part 1; then
   step mapa-3d-abajo carro:abajo 4
   step mapa-3d-nav-salir nav-salir 3
   step mapa-3d-centro carro:centro 2
-  for t in faro carbono cards cockpit aurora cobalto; do step "mapa-3d-$t" "tema-premium:$t" 6; done
+  for t in faro carbono cards cockpit mirage aurora cobalto; do step "mapa-3d-$t" "tema-premium:$t" 6; done
   step mapa-3d-cockpit-mapa cabina:1 4
   step mapa-3d-cockpit-cabina cabina:0 3
   step mapa-3d-claro tema:claro 5
@@ -269,7 +292,7 @@ if part 1; then
   adb shell input swipe 330 200 700 200 250; sleep 3
   shot "$(printf %03d $N)-deslizar-mapa"
   # el carrusel en cada tema (página del video y del mapa)
-  for t in tema-premium:aurora tema-premium:cobalto tema-premium:faro tema-premium:carbono tema-premium:cards tema-premium:cockpit tema-premium: ; do
+  for t in tema-premium:aurora tema-premium:cobalto tema-premium:faro tema-premium:carbono tema-premium:cards tema-premium:cockpit tema-premium:mirage tema-premium: ; do
     n=${t#tema-premium:}; [ -z "$n" ] && n=clasico
     step "centro-$n" "$t" 6
     step "centro-$n-video" centro:video 6
@@ -316,6 +339,15 @@ if part 2; then
   adb logcat -d -s StradaBt 2>/dev/null | grep "Al encender" > $OUT/al-encender.txt
   step encender-limpiar pref:boot_app= 3
   step encender-play-off pref:boot_play= 3
+  # ── 2.47: «Abrir StradaOS al encender» (Android 10+ pide «Mostrar sobre otras apps») y «Volver a StradaOS al tocar
+  # Inicio» (Accesibilidad): interruptores encendidos en Ajustes → Sistema y sus dos avisos ──
+  step encender-abrir pref:boot_open=true 3
+  step encender-volver pref:home_guard=true 3
+  step ajustes-sistema-volver ajustes:9 4
+  step aviso-superponer aviso-superponer 3 1
+  step aviso-inicio aviso-inicio 3 1
+  step encender-abrir-off pref:boot_open= 3
+  step encender-volver-off pref:home_guard= 3
   # ── 2.38 (#80, #48): bienvenida. Ajustes → Sistema con los interruptores, la animación quieta en varios instantes
   # (la luz de atrás en sus dos pasadas, el final abriéndose y todo iluminado) y la animación completa (al final se quita)
   step bienvenida-nombre pref:user_name=Andres 2
@@ -342,6 +374,11 @@ if part 2; then
   step musica-hcn-off "hcn-sim:,stop,0,0" 3
   step musica-aa-off aa-simular:0 3
   step diag-final diag-reproductor 5 1
+  # ── 2.47: pantallas TW / Topway (com.tw.bt): la canción llega por com.unisound…SEND_ID3_INFO (si avanza el tiempo, suena) ──
+  for s in 10000 11000 12000; do adb shell am broadcast -a com.unisound.intent.action.SEND_ID3_INFO --es musicTitle Cancion_TW --es musicArtist StradaOS_TW --ei musicProgress $s --ei musicDuration 200000 >/dev/null 2>&1; sleep 1; done
+  step musica-tw diag-reproductor 5 1
+  adb shell am broadcast -a com.unisound.intent.action.SEND_ID3_INFO --ei musicProgress 0 >/dev/null 2>&1; sleep 1
+  step musica-tw-fin diag-reproductor 5 1
   # ── 2.36 (#76): carátula por internet: ajuste, prueba paso a paso (con red real del emulador) y búsqueda con una pista ──
   step caratulas-on pref:cover_online=true 3
   step ajustes-musica-caratulas ajustes:8 4
@@ -396,7 +433,9 @@ if part 3; then
   step celular-esperando-horizontal sim:0 6
   adb forward tcp:47322 tcp:47322
   echo v > /tmp/link-ctl
-  python3 "$(dirname "$0")/link-falso.py" 127.0.0.1 47322 /tmp/link-ctl > $OUT/link-falso.txt 2>&1 &
+  echo 1 > /tmp/link-toque
+  echo 1 > /tmp/link-giro
+  python3 -u "$(dirname "$0")/link-falso.py" 127.0.0.1 47322 /tmp/link-ctl /tmp/link-toque /tmp/link-giro > $OUT/link-falso.txt 2>&1 &
   LF=$!
   sleep 10
   # 2.44 r10: aviso de manejo la primera vez que se ve el celular conectado (atrás lo cierra)
@@ -405,8 +444,31 @@ if part 3; then
   step celular-vertical-ampliado celular-ampliar:1 5
   step celular-vertical-normal celular-ampliar:0 5
   step celular-lento celular-lento 5
+  # 2.45: control táctil (el Link simulado anota en link-falso.txt cada toque y botón que le llega)
+  step celular-tocar celular-tocar:0.5,0.4 3
+  step celular-arrastrar celular-arrastrar:0.5,0.75,0.5,0.25 3
+  step celular-tecla-atras celular-tecla:0 2
+  step celular-tecla-inicio celular-tecla:1 2
+  step celular-tecla-recientes celular-tecla:2 2
+  # r2: girar el celular a horizontal y volverlo (el Link simulado anota «girar»); sin permiso solo sale el aviso
+  step celular-girar celular-tecla:3 3
+  step celular-girado-boton celular-panel 3
+  step celular-girar-normal celular-tecla:3 3
+  echo 0 > /tmp/link-giro; sleep 3
+  step celular-girar-sin-permiso celular-tecla:3 2
+  echo 1 > /tmp/link-giro; sleep 3
+  step celular-botones-ampliado celular-ampliar:1 5
+  step celular-tocar-ampliado celular-tocar:0.8,0.2 3
+  step celular-botones-normal celular-ampliar:0 5
+  echo 0 > /tmp/link-toque; sleep 3
+  step celular-toque-sin-activar celular-tocar:0.5,0.5 2
+  step celular-toque-sin-activar-boton celular-tecla:1 2
+  echo 2 > /tmp/link-toque; sleep 3
+  step celular-toque-no-puede celular-tocar:0.5,0.5 2
+  echo 1 > /tmp/link-toque; sleep 3
   echo h > /tmp/link-ctl; sleep 4
   step celular-horizontal celular-panel 6
+  step celular-horizontal-tocar celular-tocar:0.25,0.5 3
   step celular-horizontal-ampliado celular-ampliar:1 5
   step celular-horizontal-normal celular-ampliar:0 5
   # 2.44 r2: tarjetas (clima, velocidad, accesos), un acceso puesto, su menú, el selector y sin tarjetas
@@ -431,6 +493,24 @@ if part 3; then
   step celular-cards-panel celular-panel 8
   step celular-cards-inicio celular-cerrar 3
   step celular-cards-panel-inicio celular-panel 8
+  # 2.46: Mirage Glass con el celular en su ventana (vertical, un toque, ampliado y de vuelta, horizontal, pantalla vertical)
+  step celular-mirage-cerrar celular-cerrar 3
+  step celular-mirage tema-premium:mirage 9
+  step celular-mirage-inicio celular-cerrar 5
+  step celular-mirage-tocar mirage-tocar:0.5,0.5 3
+  step celular-mirage-ampliar mirage-ampliar 6
+  step celular-mirage-vuelve celular-cerrar 5
+  step celular-mirage-derecha pref:mg_win=right 8
+  echo h > /tmp/link-ctl; sleep 6
+  step celular-mirage-horizontal celular-cerrar 6
+  step celular-mirage-horizontal-izq pref:mg_win= 8
+  step celular-mirage-pantalla-vertical sim:6 8
+  step celular-mirage-pantalla-horizontal sim:0 8
+  echo v > /tmp/link-ctl; sleep 6
+  step celular-mirage-vertical-otra-vez celular-cerrar 6
+  step celular-mirage-claro tema:claro 7
+  step celular-mirage-oscuro tema:oscuro 6
+  step celular-cards-otra-vez tema-premium:cards 7
   step celular-pantalla-vertical sim:6 7
   step celular-pantalla-vertical-panel celular-panel 6
   step celular-pantalla-horizontal sim:0 7
@@ -440,6 +520,43 @@ if part 3; then
   step celular-fin celular-cerrar 2
   step celular-apagar pref:link_on=false 4
   kill $LF 2>/dev/null; adb forward --remove tcp:47322 2>/dev/null
+  # 2.45: el control táctil tiene que haber llegado al Link simulado (toques con el control listo, ninguno sin él)
+  TA=$(grep -c "toque abajo" $OUT/link-falso.txt); TU=$(grep -c "toque arriba" $OUT/link-falso.txt); TK=$(grep -c "tecla" $OUT/link-falso.txt)
+  TH=$(grep -c "girar horizontal" $OUT/link-falso.txt); TN=$(grep -c "girar normal" $OUT/link-falso.txt)
+  echo "control táctil: $TA abajo, $TU arriba, $TK teclas, giro $TH horizontal / $TN normal" | tee $OUT/toques.txt
+  if [ "$TA" -ne 5 ] || [ "$TU" -ne 5 ] || [ "$TK" -ne 3 ] || [ "$TH" -ne 1 ] || [ "$TN" -ne 1 ]; then
+    echo "FALLO control táctil: se esperaban 5 toques abajo, 5 arriba, 3 teclas y 1 giro de ida y vuelta (ver link-falso.txt)" | tee -a $OUT/CIERRES.txt
+  fi
+  # ── 2.46 (en la parte 3: la 1 ya llega al límite de tiempo): Mirage Glass (fondos, vidrio, los 3 velocímetros, ventana a la derecha, claro, sin barra ni reproductor,
+  # pantalla vertical y la ventana del fondo) ──
+  step premium-mirage tema-premium:mirage 7
+  step premium-mirage-pista pista-demo:Night_Drive 3
+  step premium-mirage-fondo mirage-fondo 4 1
+  step premium-mirage-neon pref:mg_wall=neon 6
+  step premium-mirage-analogico pref:speedo=1 5
+  step premium-mirage-digital pref:speedo=0 5
+  step premium-mirage-derecha pref:mg_win=right 5
+  step premium-mirage-fuerte pref:mg_glass=2 5
+  step premium-mirage-mas-oscuro pref:mg_dim=2 5
+  step premium-mirage-bosque pref:mg_wall=bosque 6
+  step premium-mirage-claro tema:claro 6
+  step premium-mirage-fondo-claro mirage-fondo 4 1
+  step premium-mirage-oscuro tema:oscuro 6
+  step premium-mirage-sin-barra pref:dock_mode=s:none 5
+  step premium-mirage-con-barra pref:dock_mode= 5
+  step premium-mirage-sin-rep pref:show_player=false 5
+  step premium-mirage-con-rep pref:show_player=true 5
+  step premium-mirage-sin-clima pref:weather_on=false 5
+  step premium-mirage-con-clima pref:weather_on=true 5
+  step premium-mirage-vertical sim:6 7
+  step premium-mirage-vertical-izq pref:mg_win= 6
+  step premium-mirage-horizontal sim:0 7
+  step premium-mirage-mixto pref:speedo= 5
+  step premium-mirage-suave pref:mg_glass=0 5
+  for w in atardecer liquido ciudad boreal oceano dunas grafito; do step "premium-mirage-$w" "pref:mg_wall=$w" 5; done
+  step premium-mirage-normal pref:mg_glass= 4
+  step premium-mirage-dim-normal pref:mg_dim= 4
+  step premium-mirage-wall-normal pref:mg_wall= 5
   # ── temas de pago: desbloqueo, código y paquete ──
   step lic-prueba lic-prueba:1 3
   step desbloquear desbloquear:faro 5 1
@@ -447,6 +564,85 @@ if part 3; then
   step desbloquear-paquete desbloquear:faro 5 1
   step paquete-off paquete:0 2
   step lic-prueba-off lic-prueba:0 3
+  # ── P4 (solo la versión de Google Play): cobro de Google para los temas de pago. El emulador no tiene Play Store:
+  #    la compra debe avisar «Google Play no está disponible», sin cerrarse; lo comprado se simula con play_owned ──
+  if adb shell dumpsys package $PKG | tr -d '\r' | grep -q "targetSdk=36"; then
+    step play-lic lic-prueba:1 3
+    step play-desbloquear desbloquear:mirage 9 1
+    step play-restaurar play-restaurar 8 1
+    step play-galeria pestana-temas:1 4
+    scroll; scroll; scroll; shot "$(printf %03d $N)-play-galeria-abajo"
+    adb shell input keyevent 4; sleep 2
+    step play-comprado-pref pref:play_owned=mirage 2
+    step play-comprado play-comprado:mirage 4
+    ui_tap "aplicar ahora|apply now"; sleep 5; shot "$(printf %03d $N)-play-aplicado"
+    step play-pendiente-pref "pref:play_owned=" 2
+    step play-pendiente-pref2 pref:play_pending=faro 2
+    step play-pendiente desbloquear:faro 4 1
+    for e in 3 4 5 6; do step "play-error-$e" "play-error:$e" 3 1; done
+    step play-limpio "pref:play_pending=" 2
+    step play-quitar tema-premium: 5
+    step play-lic-off lic-prueba:0 3
+  fi
+  # ── P3 (solo la versión de Google Play en Android 11+): selectores de Android para videos, el .map y las fotos ──
+  if [ "$API" -ge 30 ] && adb shell dumpsys package $PKG | tr -d '\r' | grep -q "targetSdk=36"; then
+    adb shell mkdir -p /sdcard/Movies/Viajes >/dev/null 2>&1
+    adb push "$(dirname "$0")/prueba-video.mp4" /sdcard/Movies/prueba-stradaos.mp4 >/dev/null 2>&1
+    adb push "$(dirname "$0")/prueba-video.mp4" /sdcard/Movies/Viajes/otro-stradaos.mp4 >/dev/null 2>&1
+    head -c 4096 /dev/urandom > /tmp/prueba-falso.map
+    adb push /tmp/prueba-falso.map /sdcard/Download/prueba-falso.map >/dev/null 2>&1
+    adb push "$(dirname "$0")/../../app/src/main/assets/logo.png" /sdcard/Download/foto-stradaos.png >/dev/null 2>&1
+    adb shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/Download/foto-stradaos.png >/dev/null 2>&1
+    sleep 3
+    # el inicio clásico con la tarjeta del centro de mapa y video (la parte 3 termina en un tema de pago sin carrusel)
+    step saf-clasico tema-premium: 6
+    step saf-carrusel pref:center_card=both 4
+    step saf-sin-carpeta "pref:video_dir=" 2
+    step saf-centro-vacio centro:video 5
+    # elegir la carpeta Movies con el selector de Android (abre en Movies) y darle permiso
+    step saf-videos saf-videos 6
+    ui_tap "use this folder|usar esta carpeta"; sleep 3; shot "$(printf %03d $N)-saf-permiso"
+    ui_tap "allow|permitir"; sleep 6; shot "$(printf %03d $N)-saf-videos-elegida"
+    step saf-centro-video centro:video 9
+    step saf-elegir video-elegir 6
+    step saf-elegir-viajes video-fila:0 5
+    step saf-elegir-video video-fila:0 6
+    step saf-ajustes ajustes:7 4
+    scroll; shot "$(printf %03d $N)-saf-ajustes-medio"
+    adb shell input keyevent 4; sleep 2
+    # el .map con el selector (es falso: debe decir «no es un mapa de mapsforge», no «sin permiso»)
+    step saf-mapa saf-mapa 6
+    ui_tap "prueba-falso.map"; sleep 4; shot "$(printf %03d $N)-saf-mapa-error"
+    adb shell input keyevent 4; sleep 2
+    step saf-mapa-buscar mapa-buscar 6
+    shot "$(printf %03d $N)-saf-mapa-buscar"
+    adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 2
+    # foto del vehículo con el selector de archivos
+    step saf-foto saf-foto 6
+    ui_tap ".*foto-stradaos.*"; sleep 6; shot "$(printf %03d $N)-saf-foto"
+    adb shell input keyevent 4; sleep 2
+    # copia de seguridad en Download/StradaOS (ida y vuelta) y diagnóstico en Download/StradaDiag
+    step saf-copia copia-prueba 4
+    adb shell ls -l /sdcard/Download/StradaOS/ /sdcard/Download/StradaDiag/ >> $OUT/saf-archivos.txt 2>&1
+    adb shell run-as $PKG cat files/fallos.txt 2>/dev/null | grep -E "PRUEBA copia|SAF" >> $OUT/saf-archivos.txt
+    step saf-copia-restaurar copia-restaurar 5 1
+    step saf-centro-mapa centro:mapa 4
+    # P6: quitar la carpeta elegida (Ajustes → Carpeta de videos → «Quitar una carpeta…»): sin carpetas, abre el selector
+    step saf-carpeta carpeta-videos 9
+    ui_tap "quitar una carpeta…"; sleep 3; shot "$(printf %03d $N)-saf-quitar-lista"
+    ui_tap "movies"; sleep 3; shot "$(printf %03d $N)-saf-quitar-confirmar"
+    ui_tap "quitar"; sleep 5; shot "$(printf %03d $N)-saf-quitada"
+    step saf-carpeta-sin carpeta-videos 6
+    adb shell input keyevent 4; sleep 3
+    # P6: Android Auto sin app (Play 11+: no busca el APK; manda a la página de Open Headunit) y diagnóstico sin APK
+    step saf-aa "pref:conn_app=" 2
+    step saf-aa-dialogo abrir-aa 4
+    ui_tap "ver la página"; sleep 3; shot "$(printf %03d $N)-saf-aa-pagina"
+    adb shell input keyevent 4; sleep 2
+    step saf-diag diag-exportar 25
+    adb shell ls -l /sdcard/Download/StradaDiag/ > $OUT/saf-diag.txt 2>&1
+    adb shell input keyevent 4; sleep 2
+  fi
 fi
 # el asistente va al final: su primer paso (idioma) no se cierra con «atrás» y taparía los pasos siguientes
 if part 2; then step asistente asistente 5; fi

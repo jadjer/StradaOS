@@ -93,7 +93,7 @@ Quitar la foto	Remove the photo
 Elegir foto	Choose photo
 Foto del vehículo	Vehicle photo
 ¿De dónde sacamos la foto?	Where should we get the photo from?
-Consejo: usa una foto del carro de lado o de frente con fondo liso (blanco, gris o cielo). El fondo se quita solo.	Tip: use a side or front photo of the car on a plain background (white, gray or sky). The background is removed automatically.
+Consejo: usa una foto del carro de lado o de frente. Se usa tal cual, así que se ve mejor recortada (PNG sin fondo) o con un fondo liso.	Tip: use a side or front photo of the car. It's used as is, so it looks best cropped (PNG without background) or on a plain background.
 Memoria / USB	Storage / USB
 Galería	Gallery
 Elige la foto	Choose the photo
@@ -2070,3 +2070,188 @@ Clima, velocidad y accesos directos al lado del video	Weather, speed and shortcu
 Pasar el sonido al Bluetooth	Switch sound to Bluetooth
 Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	When the phone connects, briefly opens “Bluetooth Audio” so the sound plays through the car
 Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	While driving, use the phone screen only for maps, music and calls. Don't watch videos or play games: it's dangerous and illegal in many countries.
+Atrás	Back
+Inicio	Home
+Recientes	Recents
+Actualiza StradaOS Link para tocar el celular desde aquí	Update StradaOS Link to control your phone from here
+Tu celular necesita Android 7 o más nuevo para tocarlo desde aquí	Your phone needs Android 7 or newer to be controlled from here
+Para tocar el celular desde aquí, activa el control táctil en StradaOS Link	To control your phone from here, turn on touch control in StradaOS Link
+Girar el celular	Rotate phone
+Para girar el celular desde aquí, permite «Mostrar sobre otras apps» en StradaOS Link	To rotate your phone from here, allow “Display over other apps” in StradaOS Link
+Celular en horizontal: las apps que solo funcionan en vertical pueden verse raras	Phone in landscape: apps that only work in portrait may look odd
+Celular como estaba	Phone back to normal
+Sin celular	No phone
+Fondo de Mirage Glass	Mirage Glass wallpaper
+Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	It shows behind the glass. Pick one of ours or your own image.
+Líquido	Liquid
+Boreal	Boreal
+Océano	Ocean
+Dunas	Dunes
+Neón	Neon
+Bosque	Forest
+Tu imagen	Your image
+Memoria o USB	Storage or USB
+Elegir imagen…	Choose image…
+Vidrio	Glass
+Suave	Soft
+Fuerte	Strong
+Oscurecer el fondo	Darken the wallpaper
+Un poco	A little
+Fondo	Wallpaper
+Detrás del vidrio. También tocando sostenido un espacio libre del inicio	Behind the glass. Also by long-pressing an empty spot on the home screen
+Ventana del celular	Phone window
+Sin celular conectado muestra el mapa en vivo	With no phone connected it shows the live map
+Con {} la ventana muestra el mapa o tu celular	In {} the window shows the map or your phone
+Máx	High
+Mín	Low
+Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de StradaOS Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.	Glass cards over the wallpaper you choose (9 included or your own image). The StradaOS Link phone window sits on one side and, with no phone, shows the live map. The time, the weather, the speedometer in its three styles and the player with the album art behind the glass. Long-press an empty spot of the wallpaper to change it.
+Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de StradaOS siguen siendo gratis.	Aurora and Cobalto are free. The others are a one-time purchase on Google Play. All StradaOS features stay free.
+StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	StradaOS is free. Download it only from Google Play, GitHub or our website
+Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:	The only official sources of StradaOS are Google Play, GitHub (github.com/lordnordic-debug/StradaOS) and our website. This is StradaOS on Google Play:
+Si te gusta usar StradaOS, dale una estrella en GitHub.	If you enjoy StradaOS, give it a star on GitHub.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	To install it, open “{}” with the screen's file manager.
+Agregar carpeta…	Add folder…
+Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	Choose your videos folder (in the memory or on a USB drive) in Settings → Map & weather → Video folder.
+Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	Tap to choose your videos folder (in the memory or on a USB drive)
+No se pudo abrir la carpeta	Couldn't open the folder
+Restaurar compras de Google Play	Restore Google Play purchases
+Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	Your payment is pending. When Google confirms it, the theme unlocks by itself.
+Revisar ahora	Check now
+Conectando con Google Play…	Connecting to Google Play…
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Buy {} once with Google Play. It's yours forever on every screen and phone with your Google account.
+Todas las funciones de StradaOS siguen siendo gratis.	All StradaOS features are still free.
+Comprar · {}	Buy · {}
+Comprar	Buy
+Restaurar compras	Restore purchases
+Pago pendiente	Payment pending
+{} es tuyo. Gracias por apoyar StradaOS.	{} is yours. Thanks for supporting StradaOS.
+Buscando tus compras en Google Play…	Looking for your purchases on Google Play…
+No encontramos temas comprados con esta cuenta de Google.	We didn't find any themes bought with this Google account.
+Listo: tienes 1 tema comprado.	Done: you have 1 theme purchased.
+Listo: tienes {} temas comprados.	Done: you have {} themes purchased.
+Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	This theme isn't on sale on Google Play yet. Try again later.
+No hay conexión con Google Play. Revisa el internet e inténtalo de nuevo.	No connection to Google Play. Check the internet and try again.
+Google Play no está disponible en este dispositivo o en esta cuenta. Abre Play Store, inicia sesión y vuelve a intentarlo.	Google Play isn't available on this device or account. Open Play Store, sign in and try again.
+Google Play no pudo completar la compra. Inténtalo de nuevo; no se te cobró nada.	Google Play couldn't complete the purchase. Try again; you weren't charged.
+Detalle	Details
+En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	On your Android phone (5 or newer): scan the code or search for it on Google Play.
+Quitar una carpeta…	Remove a folder…
+StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.	StradaOS will stop seeing the videos in this folder. The videos are not deleted.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	This screen doesn't have built-in Android Auto.\n\nInstall the “Open Headunit” app: it's on Google Play and also free on its GitHub page. Then connect your phone with a USB cable.
+Ver la página	View the page
+Descárgala e instálala en esta pantalla.	Download it and install it on this screen.
+Guarda información de las apps de audio en la carpeta Download	Saves information about the audio apps in the Download folder
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/StradaOS	Every time you change something, a copy is updated in the Download/StradaOS folder
+Estado de la luz del motor y monitores	Check-engine light and monitor status
+Estado del sistema de combustible	Fuel system status
+Carga del motor (%)	Engine load (%)
+Temperatura del refrigerante (°C)	Coolant temperature (°C)
+Corrección corta de mezcla, banco 1 (%)	Short-term fuel trim, bank 1 (%)
+Corrección larga de mezcla, banco 1 (%)	Long-term fuel trim, bank 1 (%)
+Corrección corta de mezcla, banco 2 (%)	Short-term fuel trim, bank 2 (%)
+Corrección larga de mezcla, banco 2 (%)	Long-term fuel trim, bank 2 (%)
+Presión de combustible (kPa)	Fuel pressure (kPa)
+Presión del múltiple de admisión MAP (kPa)	Intake manifold pressure MAP (kPa)
+Velocidad (km/h)	Speed (km/h)
+Avance del encendido (°)	Ignition timing advance (°)
+Temperatura del aire de admisión (°C)	Intake air temperature (°C)
+Flujo de aire MAF (g/s)	MAF air flow (g/s)
+Posición del acelerador (%)	Throttle position (%)
+Sensores de oxígeno presentes	Oxygen sensors present
+Sensor de oxígeno 1 (banco 1)	Oxygen sensor 1 (bank 1)
+Sensor de oxígeno 2 (banco 1)	Oxygen sensor 2 (bank 1)
+Sensor de oxígeno 3	Oxygen sensor 3
+Sensor de oxígeno 4	Oxygen sensor 4
+Norma OBD del vehículo	Vehicle OBD standard
+Tiempo desde el arranque (s)	Time since engine start (s)
+Distancia con la luz del motor encendida (km)	Distance with check-engine light on (km)
+Presión del riel de combustible (kPa)	Fuel rail pressure (kPa)
+Sensor de oxígeno de banda ancha 1	Wideband oxygen sensor 1
+EGR comandada (%)	Commanded EGR (%)
+Purga EVAP comandada (%)	Commanded EVAP purge (%)
+Nivel de combustible (%)	Fuel level (%)
+Arranques desde que se borraron los códigos	Warm-ups since codes were cleared
+Distancia desde que se borraron los códigos (km)	Distance since codes were cleared (km)
+Presión de vapor EVAP (Pa)	EVAP vapor pressure (Pa)
+Presión barométrica (kPa)	Barometric pressure (kPa)
+Sensor de oxígeno de banda ancha 1 (corriente)	Wideband oxygen sensor 1 (current)
+Temperatura del catalizador, banco 1 (°C)	Catalyst temperature, bank 1 (°C)
+Temperatura del catalizador, banco 1 sensor 2 (°C)	Catalyst temperature, bank 1 sensor 2 (°C)
+Estado de los monitores en este ciclo	Monitor status this drive cycle
+Voltaje del computador (V)	Control module voltage (V)
+Carga absoluta (%)	Absolute load (%)
+Relación aire/combustible comandada	Commanded air/fuel ratio
+Posición relativa del acelerador (%)	Relative throttle position (%)
+Temperatura exterior (°C)	Ambient air temperature (°C)
+Posición absoluta del acelerador B (%)	Absolute throttle position B (%)
+Posición del pedal D (%)	Accelerator pedal position D (%)
+Posición del pedal E (%)	Accelerator pedal position E (%)
+Acelerador comandado (%)	Commanded throttle (%)
+Tiempo con la luz del motor encendida (min)	Time with check-engine light on (min)
+Tiempo desde que se borraron los códigos (min)	Time since codes were cleared (min)
+Tipo de combustible	Fuel type
+Porcentaje de etanol (%)	Ethanol percentage (%)
+Corrección corta de la sonda O2 secundaria, banco 1 (%)	Short-term secondary O2 sensor trim, bank 1 (%)
+Corrección larga de la sonda O2 secundaria, banco 1 (%)	Long-term secondary O2 sensor trim, bank 1 (%)
+Posición relativa del pedal (%)	Relative pedal position (%)
+Batería híbrida (%)	Hybrid battery (%)
+Temperatura del aceite del motor (°C)	Engine oil temperature (°C)
+Avance de inyección (°)	Fuel injection timing (°)
+Consumo de combustible (L/h)	Fuel consumption (L/h)
+Torque pedido (%)	Driver demand torque (%)
+Torque real (%)	Actual engine torque (%)
+Torque de referencia (Nm)	Reference engine torque (Nm)
+Odómetro (km)	Odometer (km)
+%d códigos	%d codes
+lazo abierto (motor frío)	open loop (cold engine)
+lazo cerrado (normal)	closed loop (normal)
+lazo abierto (carga o freno motor)	open loop (load or engine braking)
+lazo abierto por falla	open loop due to a fault
+lazo cerrado con falla de sensor	closed loop with a sensor fault
+OBD y OBD-II	OBD and OBD-II
+EOBD (Europa)	EOBD (Europe)
+EOBD y OBD-II	EOBD and OBD-II
+EOBD, OBD y OBD-II	EOBD, OBD and OBD-II
+JOBD (Japón)	JOBD (Japan)
+tipo	type
+Informe OBD-II de StradaOS	StradaOS OBD-II report
+Voltaje en el conector	Voltage at the connector
+el auto no lo entrega	the car doesn't provide it
+Datos estándar que entrega el auto (modo 01)	Standard data your car provides (mode 01)
+sin respuesta	no response
+%d datos estándar.	%d standard data items.
+Monitores de emisiones (✓ listo, ✗ incompleto)	Emission monitors (✓ ready, ✗ incomplete)
+Información (modo 09)	Information (mode 09)
+PIDs disponibles	Available PIDs
+Calibración	Calibration
+Nombre del computador	ECU name
+Datos propios de la marca (crudos)	Manufacturer-specific data (raw)
+Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compara estos bytes con lo que muestra Torque.	To find a value (for example the transmission oil temperature), compare these bytes with what Torque shows.
+(El auto no usa CAN: estas lecturas no se prueban en este protocolo.)	(The car doesn't use CAN: these readings aren't tried with this protocol.)
+motor	engine
+caja automática	automatic transmission
+Falta el permiso «Mostrar sobre otras apps»: toca para darlo	Missing the “Display over other apps” permission: tap to allow it
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	For screens that always start on their factory menu. On Android 10 or newer it asks for “Display over other apps”
+Para pantallas que siempre arrancan en su menú de fábrica	For screens that always start on their factory menu
+Volver a StradaOS al tocar Inicio	Return to StradaOS on Home
+Falta activar la Accesibilidad de StradaOS: toca para abrirla	StradaOS Accessibility isn't on yet: tap to open it
+Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	For screens that go back to their factory menu even when StradaOS is the launcher. Uses StradaOS Accessibility
+Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.	Since Android 10, an app can only open by itself at startup if it has the “Display over other apps” permission. StradaOS uses it only for that.\n\nIn the window that opens, find StradaOS and turn it on.
+Abrir el ajuste	Open the setting
+Esta pantalla no tiene ese ajuste	This screen doesn't have that setting
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Some screens open their factory menu at startup or when you tap Home, even when StradaOS is the launcher. With this, StradaOS comes back by itself when that menu appears.\n\nTo see it, Android asks you to turn on StradaOS Accessibility (“Android Auto album art”). It doesn't read what you type and saves or sends nothing. To get into the factory menu: Settings → System → Open the factory launcher.
+Abrir Accesibilidad	Open Accessibility
+Pantalla TW (com.tw.bt): no aplica	TW screen (com.tw.bt): not applicable
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	TW screen (com.tw.bt): requests {} · messages {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	TW screen (com.tw.bt): requests {} · messages {}, the last one {} s ago: {}
+botones por el servicio del equipo: {}	buttons through the unit's service: {}
+no disponible	not available
+sin permiso	no permission
+TW: botón {} por el servicio del equipo	TW: {} button through the unit's service
+siguiente	next
+anterior	previous
+play/pausa	play/pause
+Inicio: apareció {} y se volvió a StradaOS	Home: {} appeared and StradaOS came back
+luz encendida	light on
+luz apagada	light off
+1 código	1 code

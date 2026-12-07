@@ -93,7 +93,7 @@ Quitar la foto	Retirer la photo
 Elegir foto	Choisir une photo
 Foto del vehículo	Photo du véhicule
 ¿De dónde sacamos la foto?	D'où prendre la photo ?
-Consejo: usa una foto del carro de lado o de frente con fondo liso (blanco, gris o cielo). El fondo se quita solo.	Conseil : utilisez une photo de la voiture de côté ou de face sur fond uni (blanc, gris ou ciel). Le fond est retiré automatiquement.
+Consejo: usa una foto del carro de lado o de frente. Se usa tal cual, así que se ve mejor recortada (PNG sin fondo) o con un fondo liso.	Conseil : utilisez une photo de la voiture de côté ou de face. Elle est utilisée telle quelle : l'idéal est une image détourée (PNG sans fond) ou sur fond uni.
 Memoria / USB	Mémoire / USB
 Galería	Galerie
 Elige la foto	Choisissez la photo
@@ -2066,3 +2066,188 @@ Clima, velocidad y accesos directos al lado del video	Météo, vitesse et raccou
 Pasar el sonido al Bluetooth	Passer le son en Bluetooth
 Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	Quand le téléphone se connecte, ouvre un instant « Audio Bluetooth » pour que le son sorte par la voiture
 Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	En conduisant, utilisez l'écran du téléphone uniquement pour les cartes, la musique et les appels. Ne regardez pas de vidéos et ne jouez pas : c'est dangereux et interdit dans de nombreux pays.
+Atrás	Retour
+Inicio	Accueil
+Recientes	Récents
+Actualiza StradaOS Link para tocar el celular desde aquí	Mettez à jour StradaOS Link pour contrôler le téléphone d'ici
+Tu celular necesita Android 7 o más nuevo para tocarlo desde aquí	Votre téléphone doit avoir Android 7 ou plus récent pour être contrôlé d'ici
+Para tocar el celular desde aquí, activa el control táctil en StradaOS Link	Pour contrôler le téléphone d'ici, activez le contrôle tactile dans StradaOS Link
+Girar el celular	Faire pivoter le téléphone
+Para girar el celular desde aquí, permite «Mostrar sobre otras apps» en StradaOS Link	Pour faire pivoter le téléphone d'ici, autorisez « Superposition sur d'autres applis » dans StradaOS Link
+Celular en horizontal: las apps que solo funcionan en vertical pueden verse raras	Téléphone en paysage : les applis qui ne fonctionnent qu'en portrait peuvent sembler étranges
+Celular como estaba	Téléphone comme avant
+Sin celular	Pas de téléphone
+Fondo de Mirage Glass	Fond d’écran de Mirage Glass
+Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	Il s’affiche derrière le verre. Choisissez-en un inclus ou votre propre image.
+Líquido	Liquide
+Boreal	Boréal
+Océano	Océan
+Dunas	Dunes
+Neón	Néon
+Bosque	Forêt
+Tu imagen	Votre image
+Memoria o USB	Mémoire ou USB
+Elegir imagen…	Choisir une image…
+Vidrio	Verre
+Suave	Doux
+Fuerte	Fort
+Oscurecer el fondo	Assombrir le fond
+Un poco	Un peu
+Fondo	Fond d’écran
+Detrás del vidrio. También tocando sostenido un espacio libre del inicio	Derrière le verre. Aussi par un appui long sur un espace libre de l’accueil
+Ventana del celular	Fenêtre du téléphone
+Sin celular conectado muestra el mapa en vivo	Sans téléphone connecté, elle affiche la carte en direct
+Con {} la ventana muestra el mapa o tu celular	Avec {} la fenêtre affiche la carte ou votre téléphone
+Máx	Max
+Mín	Min
+Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de StradaOS Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.	Des cartes en verre sur le fond d’écran de votre choix (9 inclus ou votre propre image). La fenêtre du téléphone de StradaOS Link est sur un côté et, sans téléphone, affiche la carte en direct. L’heure, la météo, le compteur dans ses trois styles et le lecteur avec la pochette derrière le verre. Appuyez longuement sur un espace libre du fond pour le changer.
+Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de StradaOS siguen siendo gratis.	Aurora et Cobalto sont gratuits. Les autres s'achètent une seule fois sur Google Play. Toutes les fonctions de StradaOS restent gratuites.
+StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	StradaOS est gratuit. Télécharge-le uniquement depuis Google Play, GitHub ou notre site
+Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:	Les seules sources officielles de StradaOS sont Google Play, GitHub (github.com/lordnordic-debug/StradaOS) et notre site. Voici StradaOS sur Google Play :
+Si te gusta usar StradaOS, dale una estrella en GitHub.	Si tu aimes StradaOS, donne-lui une étoile sur GitHub.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	Pour l'installer, ouvre « {} » avec le gestionnaire de fichiers de l'écran.
+Agregar carpeta…	Ajouter un dossier…
+Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	Choisissez le dossier de vos vidéos (dans la mémoire ou sur une clé USB) dans Réglages → Carte et météo → Dossier des vidéos.
+Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	Touchez pour choisir le dossier de vos vidéos (dans la mémoire ou sur une clé USB)
+No se pudo abrir la carpeta	Impossible d'ouvrir le dossier
+Restaurar compras de Google Play	Restaurer les achats Google Play
+Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	Votre paiement est en attente. Dès que Google le confirme, le thème se débloque tout seul.
+Revisar ahora	Vérifier maintenant
+Conectando con Google Play…	Connexion à Google Play…
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Achetez {} une seule fois avec Google Play. Il est à vous pour toujours sur tous les écrans et téléphones avec votre compte Google.
+Todas las funciones de StradaOS siguen siendo gratis.	Toutes les fonctions de StradaOS restent gratuites.
+Comprar · {}	Acheter · {}
+Comprar	Acheter
+Restaurar compras	Restaurer les achats
+Pago pendiente	Paiement en attente
+{} es tuyo. Gracias por apoyar StradaOS.	{} est à vous. Merci de soutenir StradaOS.
+Buscando tus compras en Google Play…	Recherche de vos achats sur Google Play…
+No encontramos temas comprados con esta cuenta de Google.	Aucun thème acheté avec ce compte Google.
+Listo: tienes 1 tema comprado.	C'est fait : vous avez 1 thème acheté.
+Listo: tienes {} temas comprados.	C'est fait : vous avez {} thèmes achetés.
+Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Ce thème n'est pas encore en vente sur Google Play. Réessayez plus tard.
+No hay conexión con Google Play. Revisa el internet e inténtalo de nuevo.	Pas de connexion à Google Play. Vérifiez Internet et réessayez.
+Google Play no está disponible en este dispositivo o en esta cuenta. Abre Play Store, inicia sesión y vuelve a intentarlo.	Google Play n'est pas disponible sur cet appareil ou ce compte. Ouvrez le Play Store, connectez-vous et réessayez.
+Google Play no pudo completar la compra. Inténtalo de nuevo; no se te cobró nada.	Google Play n'a pas pu terminer l'achat. Réessayez ; vous n'avez pas été débité.
+Detalle	Détail
+En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	Sur votre téléphone Android (5 ou plus récent) : scannez le code ou cherchez l'app sur Google Play.
+Quitar una carpeta…	Retirer un dossier…
+StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.	StradaOS ne verra plus les vidéos de ce dossier. Les vidéos ne sont pas supprimées.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	Cet écran n'intègre pas Android Auto.\n\nInstallez l'appli « Open Headunit » : elle est sur Google Play et aussi gratuite sur sa page GitHub. Branchez ensuite le téléphone avec un câble USB.
+Ver la página	Voir la page
+Descárgala e instálala en esta pantalla.	Téléchargez-la et installez-la sur cet écran.
+Guarda información de las apps de audio en la carpeta Download	Enregistre des informations sur les applis audio dans le dossier Download
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/StradaOS	À chaque modification, une copie est mise à jour dans le dossier Download/StradaOS
+Estado de la luz del motor y monitores	État du voyant moteur et des moniteurs
+Estado del sistema de combustible	État du système de carburant
+Carga del motor (%)	Charge moteur (%)
+Temperatura del refrigerante (°C)	Température du liquide de refroidissement (°C)
+Corrección corta de mezcla, banco 1 (%)	Correction courte du mélange, banc 1 (%)
+Corrección larga de mezcla, banco 1 (%)	Correction longue du mélange, banc 1 (%)
+Corrección corta de mezcla, banco 2 (%)	Correction courte du mélange, banc 2 (%)
+Corrección larga de mezcla, banco 2 (%)	Correction longue du mélange, banc 2 (%)
+Presión de combustible (kPa)	Pression de carburant (kPa)
+Presión del múltiple de admisión MAP (kPa)	Pression du collecteur d'admission MAP (kPa)
+Velocidad (km/h)	Vitesse (km/h)
+Avance del encendido (°)	Avance à l'allumage (°)
+Temperatura del aire de admisión (°C)	Température de l'air d'admission (°C)
+Flujo de aire MAF (g/s)	Débit d'air MAF (g/s)
+Posición del acelerador (%)	Position du papillon (%)
+Sensores de oxígeno presentes	Sondes à oxygène présentes
+Sensor de oxígeno 1 (banco 1)	Sonde à oxygène 1 (banc 1)
+Sensor de oxígeno 2 (banco 1)	Sonde à oxygène 2 (banc 1)
+Sensor de oxígeno 3	Sonde à oxygène 3
+Sensor de oxígeno 4	Sonde à oxygène 4
+Norma OBD del vehículo	Norme OBD du véhicule
+Tiempo desde el arranque (s)	Temps depuis le démarrage (s)
+Distancia con la luz del motor encendida (km)	Distance avec le voyant moteur allumé (km)
+Presión del riel de combustible (kPa)	Pression de la rampe d'injection (kPa)
+Sensor de oxígeno de banda ancha 1	Sonde à oxygène large bande 1
+EGR comandada (%)	EGR commandée (%)
+Purga EVAP comandada (%)	Purge EVAP commandée (%)
+Nivel de combustible (%)	Niveau de carburant (%)
+Arranques desde que se borraron los códigos	Démarrages depuis l'effacement des codes
+Distancia desde que se borraron los códigos (km)	Distance depuis l'effacement des codes (km)
+Presión de vapor EVAP (Pa)	Pression de vapeur EVAP (Pa)
+Presión barométrica (kPa)	Pression barométrique (kPa)
+Sensor de oxígeno de banda ancha 1 (corriente)	Sonde à oxygène large bande 1 (courant)
+Temperatura del catalizador, banco 1 (°C)	Température du catalyseur, banc 1 (°C)
+Temperatura del catalizador, banco 1 sensor 2 (°C)	Température du catalyseur, banc 1 capteur 2 (°C)
+Estado de los monitores en este ciclo	État des moniteurs pendant ce cycle
+Voltaje del computador (V)	Tension du calculateur (V)
+Carga absoluta (%)	Charge absolue (%)
+Relación aire/combustible comandada	Rapport air/carburant commandé
+Posición relativa del acelerador (%)	Position relative du papillon (%)
+Temperatura exterior (°C)	Température extérieure (°C)
+Posición absoluta del acelerador B (%)	Position absolue du papillon B (%)
+Posición del pedal D (%)	Position de la pédale D (%)
+Posición del pedal E (%)	Position de la pédale E (%)
+Acelerador comandado (%)	Papillon commandé (%)
+Tiempo con la luz del motor encendida (min)	Temps avec le voyant moteur allumé (min)
+Tiempo desde que se borraron los códigos (min)	Temps depuis l'effacement des codes (min)
+Tipo de combustible	Type de carburant
+Porcentaje de etanol (%)	Pourcentage d'éthanol (%)
+Corrección corta de la sonda O2 secundaria, banco 1 (%)	Correction courte de la sonde O2 secondaire, banc 1 (%)
+Corrección larga de la sonda O2 secundaria, banco 1 (%)	Correction longue de la sonde O2 secondaire, banc 1 (%)
+Posición relativa del pedal (%)	Position relative de la pédale (%)
+Batería híbrida (%)	Batterie hybride (%)
+Temperatura del aceite del motor (°C)	Température de l'huile moteur (°C)
+Avance de inyección (°)	Avance à l'injection (°)
+Consumo de combustible (L/h)	Consommation de carburant (L/h)
+Torque pedido (%)	Couple demandé (%)
+Torque real (%)	Couple réel (%)
+Torque de referencia (Nm)	Couple de référence (Nm)
+Odómetro (km)	Odomètre (km)
+%d códigos	%d codes
+lazo abierto (motor frío)	boucle ouverte (moteur froid)
+lazo cerrado (normal)	boucle fermée (normal)
+lazo abierto (carga o freno motor)	boucle ouverte (charge ou frein moteur)
+lazo abierto por falla	boucle ouverte suite à une panne
+lazo cerrado con falla de sensor	boucle fermée avec panne de capteur
+OBD y OBD-II	OBD et OBD-II
+EOBD (Europa)	EOBD (Europe)
+EOBD y OBD-II	EOBD et OBD-II
+EOBD, OBD y OBD-II	EOBD, OBD et OBD-II
+JOBD (Japón)	JOBD (Japon)
+tipo	type
+Informe OBD-II de StradaOS	Rapport OBD-II de StradaOS
+Voltaje en el conector	Tension au connecteur
+el auto no lo entrega	la voiture ne le fournit pas
+Datos estándar que entrega el auto (modo 01)	Données standard fournies par la voiture (mode 01)
+sin respuesta	pas de réponse
+%d datos estándar.	%d données standard.
+Monitores de emisiones (✓ listo, ✗ incompleto)	Moniteurs d'émissions (✓ prêt, ✗ incomplet)
+Información (modo 09)	Informations (mode 09)
+PIDs disponibles	PID disponibles
+Calibración	Calibration
+Nombre del computador	Nom du calculateur
+Datos propios de la marca (crudos)	Données propres au constructeur (brutes)
+Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compara estos bytes con lo que muestra Torque.	Pour trouver une valeur (par exemple la température de l'huile de boîte), compare ces octets avec ce qu'affiche Torque.
+(El auto no usa CAN: estas lecturas no se prueban en este protocolo.)	(La voiture n'utilise pas CAN : ces lectures ne sont pas tentées avec ce protocole.)
+motor	moteur
+caja automática	boîte automatique
+Falta el permiso «Mostrar sobre otras apps»: toca para darlo	Il manque l'autorisation « Afficher par-dessus les autres applis » : touche pour l'accorder
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	Pour les écrans qui démarrent toujours sur leur menu d'usine. Sous Android 10 ou plus récent, il demande « Afficher par-dessus les autres applis »
+Para pantallas que siempre arrancan en su menú de fábrica	Pour les écrans qui démarrent toujours sur leur menu d'usine
+Volver a StradaOS al tocar Inicio	Revenir à StradaOS avec Accueil
+Falta activar la Accesibilidad de StradaOS: toca para abrirla	L'Accessibilité de StradaOS n'est pas encore activée : touche pour l'ouvrir
+Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	Pour les écrans qui reviennent à leur menu d'usine même si StradaOS est le launcher. Utilise l'Accessibilité de StradaOS
+Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.	Depuis Android 10, une app ne peut s'ouvrir seule au démarrage que si elle a l'autorisation « Afficher par-dessus les autres applis ». StradaOS l'utilise uniquement pour cela.\n\nDans la fenêtre qui s'ouvre, cherche StradaOS et active-le.
+Abrir el ajuste	Ouvrir le réglage
+Esta pantalla no tiene ese ajuste	Cet écran n'a pas ce réglage
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Certains écrans ouvrent leur menu d'usine au démarrage ou quand tu touches Accueil, même si StradaOS est le launcher. Avec ceci, StradaOS revient tout seul quand ce menu apparaît.\n\nPour le voir, Android demande d'activer l'Accessibilité de StradaOS (« Pochette Android Auto »). Il ne lit pas ce que tu tapes et n'enregistre ni n'envoie rien. Pour entrer dans le menu d'usine : Réglages → Système → Ouvrir le launcher d'usine.
+Abrir Accesibilidad	Ouvrir l'Accessibilité
+Pantalla TW (com.tw.bt): no aplica	Écran TW (com.tw.bt) : non applicable
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	Écran TW (com.tw.bt) : demandes {} · messages {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	Écran TW (com.tw.bt) : demandes {} · messages {}, le dernier il y a {} s : {}
+botones por el servicio del equipo: {}	boutons via le service de l'appareil : {}
+no disponible	non disponible
+sin permiso	sans autorisation
+TW: botón {} por el servicio del equipo	TW : bouton {} via le service de l'appareil
+siguiente	suivant
+anterior	précédent
+play/pausa	lecture/pause
+Inicio: apareció {} y se volvió a StradaOS	Accueil : {} est apparu et StradaOS est revenu
+luz encendida	voyant allumé
+luz apagada	voyant éteint
+1 código	1 code

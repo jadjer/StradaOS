@@ -5,8 +5,10 @@ Se conecta a StradaOS Prueba (por «adb forward tcp:47322 tcp:47322»), firma co
 (link-prueba.key: la versión normal de StradaOS NO la acepta, solo StradaOS Prueba) y manda video H.264 de los
 archivos link-vertical.h264 / link-horizontal.h264 a 30 cuadros por segundo, como la app real.
 
-Uso: link-falso.py HOST PUERTO ARCHIVO_DE_CONTROL
+Uso: link-falso.py HOST PUERTO ARCHIVO_DE_CONTROL [ARCHIVO_DEL_TOQUE]
 El archivo de control dice qué mandar: «v» (celular vertical), «h» (horizontal), «pausa» o «bye» (desconecta y sale).
+2.45: anuncia el control táctil (como Link 1.1) y manda su estado (CTRL) según ARCHIVO_DEL_TOQUE: «1» listo (sin
+archivo, también), «0» sin activar, «2» el celular no puede. Anota cada toque (TOUCH) y botón (KEY) que recibe.
 """
 import os
 import socket
@@ -20,7 +22,11 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 CHALLENGE, AUTH, WELCOME, REJECT = 0x01, 0x02, 0x03, 0x04
 CONFIG, FRAME, KEYFRAME, VIEW, DEC_FAIL, FPS = 0x10, 0x11, 0x12, 0x13, 0x14, 0x15
+CTRL, TOUCH, KEY, ROTATE, ORIENT = 0x16, 0x17, 0x18, 0x19, 0x1A
 PING, PONG, BYE = 0x20, 0x21, 0x30
+CAP_TOUCH, CAP_ROTATE = 1, 2
+ACTIONS = {0: "abajo", 1: "mover", 2: "arriba", 3: "cancelar"}
+KEYS = {1: "atrás", 2: "inicio", 3: "recientes"}
 
 
 def nals(data):
@@ -97,6 +103,20 @@ def sign(msg):
 
 def main():
     host, port, ctl = sys.argv[1], int(sys.argv[2]), sys.argv[3]
+    touch_file = sys.argv[4] if len(sys.argv) > 4 else None
+    rot_file = sys.argv[5] if len(sys.argv) > 5 else None     # r2: «1» puede girar (o sin archivo), «0» sin permiso
+
+    def rot_can():
+        try:
+            return (open(rot_file).read().strip() or "1") != "0" if rot_file else True
+        except OSError:
+            return True
+
+    def ctrl_state():
+        try:
+            return int(open(touch_file).read().strip() or "1") if touch_file else 1
+        except (OSError, ValueError):
+            return 1
     videos = {"v": load(os.path.join(HERE, "link-vertical.h264")), "h": load(os.path.join(HERE, "link-horizontal.h264"))}
     sizes = {"v": (352, 768), "h": (768, 352)}
     sock = None
@@ -119,15 +139,31 @@ def main():
     nonce = d[1:33]
     w, h = struct.unpack(">HH", d[33:37])
     name_len = struct.unpack(">H", d[37:39])[0]
-    print("link-falso: pantalla", d[39:39 + name_len].decode("utf-8"), w, "x", h)
+    end = 39 + name_len
+    caps = struct.unpack(">I", d[end:end + 4])[0] if len(d) >= end + 4 else 0
+    print("link-falso: pantalla", d[39:end].decode("utf-8"), w, "x", h, "capacidades", caps)
     device = "Celular de prueba"
     sig = sign(b"SOSL1" + nonce + device.encode("utf-8"))
-    send(sock, lock, AUTH, bytes([1]) + utf("prueba") + utf(device) + struct.pack(">H", len(sig)) + sig)
+    send(sock, lock, AUTH, bytes([1]) + utf("prueba") + utf(device) + struct.pack(">H", len(sig)) + sig + struct.pack(">I", CAP_TOUCH | CAP_ROTATE))
     t, d = read_msg(sock)
     if t != WELCOME:
         print("link-falso: rechazado", t, d)
         return 1
     print("link-falso: conectado")
+    ctrl = None
+    if caps & CAP_TOUCH:
+        ctrl = ctrl_state()
+        send(sock, lock, CTRL, bytes([ctrl]))
+        print("link-falso: control táctil", ctrl)
+    land = False
+
+    def orient_state():
+        return (1 if rot_can() else 0) | (2 if land else 0)
+    orient = None
+    if caps & CAP_ROTATE:
+        orient = orient_state()
+        send(sock, lock, ORIENT, bytes([orient]))
+        print("link-falso: giro", orient)
 
     state = {"view": False, "key": True, "alive": True, "fps": 30}
 
@@ -147,6 +183,14 @@ def main():
                     print("link-falso: la pantalla pide", state["fps"], "cuadros por segundo")
                 elif t == DEC_FAIL:
                     print("link-falso: la pantalla no pudo decodificar", struct.unpack(">HH", d))
+                elif t == TOUCH and len(d) >= 9:
+                    a, x, y, vw, vh = struct.unpack(">BHHHH", d[:9])
+                    print("link-falso: toque %s %.3f %.3f (%dx%d) t=%d" % (ACTIONS.get(a, a), x / 65535, y / 65535, vw, vh, int(time.time() * 1000)), flush=True)
+                elif t == KEY and d:
+                    print("link-falso: tecla", KEYS.get(d[0], d[0]), flush=True)
+                elif t == ROTATE and d:
+                    state["land"] = d[0] == 1
+                    print("link-falso: girar", "horizontal" if d[0] == 1 else "normal", flush=True)
                 elif t == BYE:
                     state["alive"] = False
         except Exception as e:
@@ -183,6 +227,16 @@ def main():
                 send(sock, lock, FRAME, bytes([1 if key else 0]) + struct.pack(">Q", pts) + fr)
                 idx = (idx + 1) % len(frames)
                 pts += 1000000 // state["fps"]
+        if orient is not None:
+            land = state.get("land", False) and rot_can()
+            if orient_state() != orient:
+                orient = orient_state()
+                send(sock, lock, ORIENT, bytes([orient]))
+                print("link-falso: giro", orient, flush=True)
+        if ctrl is not None and ctrl_state() != ctrl:
+            ctrl = ctrl_state()
+            send(sock, lock, CTRL, bytes([ctrl]))
+            print("link-falso: control táctil", ctrl, flush=True)
         if time.time() - last_ping > 2:
             last_ping = time.time()
             send(sock, lock, PING, struct.pack(">Q", 0))
