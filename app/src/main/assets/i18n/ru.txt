@@ -460,7 +460,7 @@ Según tu dirección	По направлению движения
 Corregir el último cambio	Исправить последнюю замену
 ¿Tu tablero marca kilómetros o millas?	Приборная панель показывает километры или мили?
 Kilómetros (km)	Километры (км)
-Millas (mi)	Мили (mi)
+Millas (mi)	Мили (миль)
 Revisa el último cambio	Проверьте последнюю замену
 El último cambio ({}) queda por encima del kilometraje actual ({}). ¿Lo escribiste en otra unidad?	Последняя замена ({}) больше текущего пробега ({}). Вы ввели в другой единице?
 Corregir	Исправить
@@ -718,7 +718,7 @@ Redondo, en una esquina del mapa (en vez de la velocidad de arriba)	Круглы
 Mantenimiento	Обслуживание
 Otros mantenimientos	Другое обслуживание
 Agregar mantenimiento	Добавить обслуживание
-Filtros, bujías, frenos, correa, SOAT… Avisa por kilómetros, por tiempo o lo que llegue primero	Фильтры, свечи, тормоза, ремень, SOAT… Напоминает по пробегу, по времени или что наступит раньше
+Filtros, bujías, frenos, correa, SOAT… Avisa por kilómetros, por tiempo o lo que llegue primero	Фильтры, свечи, тормоза, ремень, ОСАГО… Напоминает по пробегу, по времени или что наступит раньше
 Filtro de aire	Воздушный фильтр
 Bujías	Свечи зажигания
 Pastillas de freno	Тормозные колодки
@@ -728,7 +728,7 @@ Correa de distribución	Ремень ГРМ
 Rotación de llantas	Ротация шин
 Alineación y balanceo	Развал-схождение и балансировка
 Revisión de la batería	Проверка аккумулятора
-Seguro obligatorio (SOAT)	Обязательная страховка (SOAT)
+Seguro obligatorio (SOAT)	Обязательная страховка (ОСАГО)
 Revisión técnico-mecánica	Техосмотр
 Otro (escribe el nombre)	Другое (введите название)
 Nombre del mantenimiento	Название обслуживания
@@ -780,7 +780,7 @@ En el inicio	На главном экране
 Mantenimiento en el inicio	Обслуживание на главном экране
 Junto a la velocidad se ve el más próximo (el aceite u otro). Los avisos siguen saliendo aunque lo ocultes	Рядом со скоростью показывается ближайшее (масло или другое). Напоминания всё равно появляются, даже если вы их скроете
 Se muestra junto a la velocidad: activa «Velocidad y servicio» en Pantalla de inicio	Показывается рядом со скоростью: включите «Скорость и сервис» в разделе «Главный экран»
-Aceite, filtros, SOAT y más	Масло, фильтры, SOAT и другое
+Aceite, filtros, SOAT y más	Масло, фильтры, ОСАГО и другое
 Ahora están en su propia sección	Теперь они в отдельном разделе
 Al encender	При включении
 Launcher predeterminado	Лаунчер по умолчанию
@@ -933,7 +933,7 @@ Blanco	Белый
 Gris suave	Мягкий серый
 Ámbar	Янтарный
 Ver ahora	Посмотреть сейчас
-Toca la pantalla para volver	Коснитесь экрана, чтобы вернуться
+Toca la pantalla para volver	Нажмите на экран, чтобы вернуться
 # Пошаговая навигация в реальном времени
 Ir a…	Перейти к…
 Recalculando…	Перестроение маршрута…
@@ -973,7 +973,7 @@ Ruta recalculada	Маршрут пересчитан
 Sal por {}	Съезд на {}
 Inicia el recorrido	Начать поездку
 En la rotonda, salida {} hacia {}	На круговом перекрёстке съезд {} на {}
-En la rotonda, toma la salida {}	На круговом перекрёстке съезжайте на {}
+En la rotonda, toma la salida {}	На круговом перекрёстке выберите съезд {}
 En la rotonda, sigue hacia {}	На круговом перекрёстке продолжайте на {}
 En la rotonda, toma la salida	На круговом перекрёстке съезжайте
 Haz un giro en U en {}	Развернитесь на {}
@@ -1239,10 +1239,10 @@ Datos del motor	Данные двигателя
 Cilindrada del motor	Рабочий объём двигателя
 Cilindrada del motor (litros)	Рабочий объём двигателя (литры)
 Protocolo	Протокол
-CAN 11 bits · 500 kbps	CAN 11 бит · 500 kbps
-CAN 29 bits · 500 kbps	CAN 29 бит · 500 kbps
-CAN 11 bits · 250 kbps	CAN 11 бит · 250 kbps
-CAN 29 bits · 250 kbps	CAN 29 бит · 250 kbps
+CAN 11 bits · 500 kbps	CAN 11 бит · 500 кбит/с
+CAN 29 bits · 500 kbps	CAN 29 бит · 500 кбит/с
+CAN 11 bits · 250 kbps	CAN 11 бит · 250 кбит/с
+CAN 29 bits · 250 kbps	CAN 29 бит · 250 кбит/с
 Escribe un número entre 0,5 y 8	Введите число от 0,5 до 8
 Máximo 6 datos	Не более 6 значений
 Hasta 6 datos del escáner, por ejemplo RPM, velocidad, refrigerante y consumo	До 6 параметров сканера, например обороты, скорость, охлаждающая жидкость и расход топлива
@@ -1302,7 +1302,7 @@ código propio de la marca	код производителя
 La API key no es válida	API-ключ недействителен
 La IA está ocupada o sin saldo. Intenta más tarde.	ИИ занят или на счёте нет средств. Попробуйте позже.
 La IA no quiso responder	ИИ отказался отвечать
-La IA respondió vacío	ИИ вернул пустой ответ
+La IA respondió vacío	ИИ прислал пустой ответ
 Luz del motor	Лампа неисправности двигателя
 Conectar	Подключить
 Auto simulado	Симулированный автомобиль
@@ -1900,7 +1900,7 @@ reintento	повторная попытка
 Preparado	Готово
 Primer cuadro	Первый кадр
 sin imagen	нет изображения
-La pantalla no puede mostrar la imagen de este video	Нет возможности отобразить изображение из этого видео
+La pantalla no puede mostrar la imagen de este video	Головное устройство не может отобразить изображение этого видео
 Mantén presionado el botón de pantalla completa para abrirlo en VLC u otra app	Нажмите и удерживайте кнопку полноэкранного режима, чтобы открыть видео в VLC или другом приложении
 Ningún video de la lista se pudo abrir	Ни одно из видео в списке открыть не удалось
 sin video	нет видео
@@ -1942,7 +1942,7 @@ Abajo	Низ
 Bienvenida al encender	Приветствие при запуске
 Una luz pasa detrás del logo y del nombre, todo se ilumina y te saluda (unos 7 segundos). Tócala para saltarla	За логотипом и названием проходит луч света; всё загорается и приветствует вас (длительность — около 7 секунд). Нажмите, чтобы пропустить.
 Saludo por voz	Голосовое приветствие
-Con la voz de la pantalla, sin internet. Si no hay voz para tu idioma, solo sale el texto	С голосовым сопровождением на экране, без подключения к интернету. Если для вашего языка голосовое сопровождение недоступно, будет отображаться только текст.
+Con la voz de la pantalla, sin internet. Si no hay voz para tu idioma, solo sale el texto	С голосовым сопровождением на головном устройстве, без подключения к интернету. Если для вашего языка голосовое сопровождение недоступно, будет отображаться только текст.
 Ver la bienvenida	Посмотреть приветствие
 Para que te salude por tu nombre, escríbelo en Tu vehículo → Tu nombre	Чтобы система приветствовала вас по имени, введите его в разделе «Ваш автомобиль» → «Ваше имя»
 No se encontró una voz en esta pantalla	На этом головном устройстве не обнаружен синтезатор речи
@@ -2001,8 +2001,8 @@ Cuidado con las estafas	Остерегайтесь мошенников
 StradaOS es gratis y no se vende. stradaos.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:	StradaOS — бесплатный продукт, не предназначенный для продажи. Сайт stradaos.com и подобные ему ресурсы нам не принадлежат; не платите им и ничего с них не скачивайте. Единственные официальные источники — это:
 Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado StradaOS.	Если когда-нибудь будет создана новая страница, мы объявим об этом здесь, а также везде, где мы обычно продвигали StradaOS.
 Descarga oficial	Официальная загрузка
-StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS бесплатен. Скачивайте его только с GitHub или с нашего сайта
-StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS бесплатен и не продаётся. Единственные официальные источники — GitHub (github.com/lordnordic-debug/StradaOS) и наш сайт:
+StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS — бесплатный продукт, не предназначенный для продажи. Скачивайте его только с GitHub или с нашего сайта.
+StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS — бесплатный продукт, не предназначенный для продажи. Единственные официальные источники — это GitHub (github.com/lordnordic-debug/StradaOS) и наш веб-сайт:
 # 2.42 (Bloque 28): opciones según el tema, Personalización y Ajustes en grupos
 Con {} el reproductor va sobre el mapa	В теме {} плеер лежит на карте
 Con {} las tarjetas tienen un lugar fijo	В теме {} у карточек фиксированное место
@@ -2029,7 +2029,7 @@ Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas 
 Quitar	Убрать
 Ver más	Подробнее
 Vista del mapa	Вид карты
-3D: el mapa se inclina y ves más camino por delante (mejor con «Según tu dirección»). Si la pantalla va lenta, vuelve a 2D	3D: карта наклоняется, и впереди видно больше дороги (лучше с «По направлению движения»). Если экран тормозит, вернитесь к 2D
+3D: el mapa se inclina y ves más camino por delante (mejor con «Según tu dirección»). Si la pantalla va lenta, vuelve a 2D	3D: карта наклоняется, и впереди видно больше дороги (лучше с «По направлению движения»). Если головное устройство тормозит, вернитесь к 2D
 Nombre de la calle	Название улицы
 Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map; si no, se pregunta por internet	Под машиной, как в Waze. С офлайн-картой берётся из файла .map; иначе запрашивается через интернет
 Mapa en 3D (inclinado) y nombre de la calle	3D-карта (наклонная) и название улицы
@@ -2048,7 +2048,7 @@ iPhone: por ahora no. Con iPhone usa CarPlay (adaptador); con Android también p
 Instala StradaOS Link	Установите StradaOS Link
 En tu celular Android (5 o más nuevo): escanea el código o entra a la página de StradaOS.	На телефоне Android (5 или новее): отсканируйте код или откройте сайт StradaOS.
 Conecta los dos a la misma red	Подключите оба к одной сети
-Lo más fácil: la pantalla se conecta al punto de acceso (hotspot) del celular.	Проще всего: экран подключается к точке доступа (hotspot) телефона.
+Lo más fácil: la pantalla se conecta al punto de acceso (hotspot) del celular.	Проще всего: головное устройство подключается к точке доступа (hotspot) телефона.
 Toca «Transmitir» en el celular	Нажмите «Транслировать» на телефоне
 Android te pide permiso cada vez. El sonido sigue por el Bluetooth del carro.	Android каждый раз спрашивает разрешение. Звук по-прежнему идёт через Bluetooth машины.
 Versión de StradaOS Link distinta: actualiza las dos apps	Другая версия StradaOS Link: обновите оба приложения
@@ -2070,21 +2070,6 @@ Clima, velocidad y accesos directos al lado del video	Погода, скорос
 Pasar el sonido al Bluetooth	Переключить звук на Bluetooth
 Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	При подключении телефона ненадолго открывает «Bluetooth-аудио», чтобы звук шёл через машину
 Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	Во время вождения используйте экран телефона только для карт, музыки и звонков. Не смотрите видео и не играйте: это опасно и во многих странах запрещено.
-StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS — бесплатный продукт, не предназначенный для продажи. Скачивайте его только с GitHub или с нашего сайта.
-StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS — бесплатный продукт, не предназначенный для продажи. Единственные официальные источники — это GitHub (github.com/lordnordic-debug/StradaOS) и наш веб-сайт:
-km/h	км/ч
- km/h	 км/ч
-mph	миль/ч
- mph	 миль/ч
-km	км
-mi	мили
-12 h	12 ч
-24 h	24 ч
-1,5 s	1.5 с
-2,5 s	2.5 с
-4 s	4 с
-Prueba: usar también el auto simulado	Тест: симулируемый автомобиль
-Solo en StradaOS Prueba. Elige «Auto simulado» en Conexión y mira el inicio	Только в пробной версии StradaOS. Выберите «» в разделе Подключение и наблюдайте за процессом запуска.
 Atrás	Назад
 Inicio	Главный экран
 Recientes	Недавние
@@ -2099,7 +2084,7 @@ Sin celular	Нет телефона
 Fondo de Mirage Glass	Фон Mirage Glass
 Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	Виден за стеклом. Выберите один из встроенных или своё изображение.
 Líquido	Жидкость
-Boreal	Сияние
+Boreal	Северное сияние
 Océano	Океан
 Dunas	Дюны
 Neón	Неон
@@ -2124,7 +2109,7 @@ Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. 
 StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	StradaOS бесплатен. Скачивайте его только из Google Play, GitHub или с нашего сайта
 Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:	Единственные официальные источники StradaOS — Google Play, GitHub (github.com/lordnordic-debug/StradaOS) и наш сайт. Это StradaOS в Google Play:
 Si te gusta usar StradaOS, dale una estrella en GitHub.	Если вам нравится StradaOS, поставьте звезду на GitHub.
-Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	Чтобы установить, откройте «{}» в файловом менеджере экрана.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	Чтобы установить, откройте «{}» в файловом менеджере головного устройства.
 Agregar carpeta…	Добавить папку…
 Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	Выберите папку с видео (в памяти или на USB-накопителе) в Настройки → Карта и погода → Папка с видео.
 Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	Нажмите, чтобы выбрать папку с видео (в памяти или на USB-накопителе)
@@ -2133,7 +2118,7 @@ Restaurar compras de Google Play	Восстановить покупки Google 
 Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	Оплата ожидает подтверждения. Когда Google её подтвердит, тема откроется сама.
 Revisar ahora	Проверить сейчас
 Conectando con Google Play…	Подключение к Google Play…
-Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Купите {} один раз через Google Play. Тема ваша навсегда на всех экранах и телефонах с вашим аккаунтом Google.
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Купите {} один раз через Google Play. Тема ваша навсегда на всех головных устройствах и телефонах с вашим аккаунтом Google.
 Todas las funciones de StradaOS siguen siendo gratis.	Все функции StradaOS остаются бесплатными.
 Comprar · {}	Купить · {}
 Comprar	Купить
@@ -2152,9 +2137,9 @@ Detalle	Подробности
 En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	На телефоне Android (5 или новее): отсканируйте код или найдите приложение в Google Play.
 Quitar una carpeta…	Убрать папку…
 StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.	StradaOS перестанет видеть видео из этой папки. Сами видео не удаляются.
-Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	Этот экран не имеет встроенного Android Auto.\n\nУстановите приложение «Open Headunit»: оно есть в Google Play, а также бесплатно на его странице GitHub. Затем подключите телефон USB-кабелем.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	Это головное устройство не имеет встроенного Android Auto.\n\nУстановите приложение «Open Headunit»: оно есть в Google Play, а также бесплатно на его странице GitHub. Затем подключите телефон USB-кабелем.
 Ver la página	Открыть страницу
-Descárgala e instálala en esta pantalla.	Скачайте и установите его на этот экран.
+Descárgala e instálala en esta pantalla.	Скачайте и установите его на это головное устройство.
 Guarda información de las apps de audio en la carpeta Download	Сохраняет сведения об аудиоприложениях в папку Download
 Cada vez que cambias algo se actualiza una copia en la carpeta Download/StradaOS	При каждом изменении обновляется копия в папке Download/StradaOS
 Estado de la luz del motor y monitores	Состояние лампы двигателя и мониторов
@@ -2165,12 +2150,12 @@ Corrección corta de mezcla, banco 1 (%)	Краткосрочная коррек
 Corrección larga de mezcla, banco 1 (%)	Долгосрочная коррекция топлива, банк 1 (%)
 Corrección corta de mezcla, banco 2 (%)	Краткосрочная коррекция топлива, банк 2 (%)
 Corrección larga de mezcla, banco 2 (%)	Долгосрочная коррекция топлива, банк 2 (%)
-Presión de combustible (kPa)	Давление топлива (kPa)
-Presión del múltiple de admisión MAP (kPa)	Давление во впускном коллекторе MAP (kPa)
-Velocidad (km/h)	Скорость (km/h)
+Presión de combustible (kPa)	Давление топлива (кПа)
+Presión del múltiple de admisión MAP (kPa)	Давление во впускном коллекторе MAP (кПа)
+Velocidad (km/h)	Скорость (км/ч)
 Avance del encendido (°)	Угол опережения зажигания (°)
 Temperatura del aire de admisión (°C)	Температура впускного воздуха (°C)
-Flujo de aire MAF (g/s)	Расход воздуха MAF (g/s)
+Flujo de aire MAF (g/s)	Расход воздуха MAF (г/с)
 Posición del acelerador (%)	Положение дроссельной заслонки (%)
 Sensores de oxígeno presentes	Имеющиеся датчики кислорода
 Sensor de oxígeno 1 (banco 1)	Датчик кислорода 1 (банк 1)
@@ -2178,22 +2163,22 @@ Sensor de oxígeno 2 (banco 1)	Датчик кислорода 2 (банк 1)
 Sensor de oxígeno 3	Датчик кислорода 3
 Sensor de oxígeno 4	Датчик кислорода 4
 Norma OBD del vehículo	Стандарт OBD автомобиля
-Tiempo desde el arranque (s)	Время с запуска двигателя (s)
-Distancia con la luz del motor encendida (km)	Пробег с горящей лампой двигателя (km)
-Presión del riel de combustible (kPa)	Давление в топливной рампе (kPa)
+Tiempo desde el arranque (s)	Время с запуска двигателя (с)
+Distancia con la luz del motor encendida (km)	Пробег с горящей лампой двигателя (км)
+Presión del riel de combustible (kPa)	Давление в топливной рампе (кПа)
 Sensor de oxígeno de banda ancha 1	Широкополосный датчик кислорода 1
 EGR comandada (%)	Заданная EGR (%)
 Purga EVAP comandada (%)	Заданная продувка EVAP (%)
 Nivel de combustible (%)	Уровень топлива (%)
 Arranques desde que se borraron los códigos	Запуски после сброса кодов
-Distancia desde que se borraron los códigos (km)	Пробег после сброса кодов (km)
-Presión de vapor EVAP (Pa)	Давление паров EVAP (Pa)
-Presión barométrica (kPa)	Барометрическое давление (kPa)
+Distancia desde que se borraron los códigos (km)	Пробег после сброса кодов (км)
+Presión de vapor EVAP (Pa)	Давление паров EVAP (Па)
+Presión barométrica (kPa)	Барометрическое давление (кПа)
 Sensor de oxígeno de banda ancha 1 (corriente)	Широкополосный датчик кислорода 1 (ток)
 Temperatura del catalizador, banco 1 (°C)	Температура катализатора, банк 1 (°C)
 Temperatura del catalizador, banco 1 sensor 2 (°C)	Температура катализатора, банк 1 датчик 2 (°C)
 Estado de los monitores en este ciclo	Состояние мониторов в этом цикле
-Voltaje del computador (V)	Напряжение блока управления (V)
+Voltaje del computador (V)	Напряжение блока управления (В)
 Carga absoluta (%)	Абсолютная нагрузка (%)
 Relación aire/combustible comandada	Заданное соотношение воздух/топливо
 Posición relativa del acelerador (%)	Относительное положение дросселя (%)
@@ -2202,8 +2187,8 @@ Posición absoluta del acelerador B (%)	Абсолютное положение 
 Posición del pedal D (%)	Положение педали D (%)
 Posición del pedal E (%)	Положение педали E (%)
 Acelerador comandado (%)	Заданный дроссель (%)
-Tiempo con la luz del motor encendida (min)	Время с горящей лампой двигателя (min)
-Tiempo desde que se borraron los códigos (min)	Время после сброса кодов (min)
+Tiempo con la luz del motor encendida (min)	Время с горящей лампой двигателя (минут)
+Tiempo desde que se borraron los códigos (min)	Время после сброса кодов (минут)
 Tipo de combustible	Тип топлива
 Porcentaje de etanol (%)	Доля этанола (%)
 Corrección corta de la sonda O2 secundaria, banco 1 (%)	Краткосрочная коррекция второго датчика O2, банк 1 (%)
@@ -2212,11 +2197,11 @@ Posición relativa del pedal (%)	Относительное положение �
 Batería híbrida (%)	Гибридная батарея (%)
 Temperatura del aceite del motor (°C)	Температура моторного масла (°C)
 Avance de inyección (°)	Угол опережения впрыска (°)
-Consumo de combustible (L/h)	Расход топлива (L/h)
+Consumo de combustible (L/h)	Расход топлива (л/ч)
 Torque pedido (%)	Запрошенный крутящий момент (%)
 Torque real (%)	Фактический крутящий момент (%)
-Torque de referencia (Nm)	Опорный крутящий момент (Nm)
-Odómetro (km)	Одометр (km)
+Torque de referencia (Nm)	Опорный крутящий момент (Н·м)
+Odómetro (km)	Одометр (км)
 %d códigos	кодов: %d
 lazo abierto (motor frío)	разомкнутый контур (холодный двигатель)
 lazo cerrado (normal)	замкнутый контур (норма)
@@ -2246,19 +2231,19 @@ Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compa
 motor	двигатель
 caja automática	автоматическая коробка
 Falta el permiso «Mostrar sobre otras apps»: toca para darlo	Нет разрешения «Поверх других приложений»: нажмите, чтобы дать его
-Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	Для экранов, которые всегда запускаются в заводском меню. На Android 10 и новее запрашивает «Поверх других приложений»
-Para pantallas que siempre arrancan en su menú de fábrica	Для экранов, которые всегда запускаются в заводском меню
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	Для головных устройств, которые всегда запускаются в заводском меню. На Android 10 и новее запрашивает «Поверх других приложений»
+Para pantallas que siempre arrancan en su menú de fábrica	Для головных устройств, которые всегда запускаются в заводском меню
 Volver a StradaOS al tocar Inicio	Возвращаться в StradaOS по кнопке Домой
 Falta activar la Accesibilidad de StradaOS: toca para abrirla	Спец. возможности StradaOS ещё не включены: нажмите, чтобы открыть
-Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	Для экранов, которые возвращаются в заводское меню, даже если StradaOS — лаунчер. Использует спец. возможности StradaOS
+Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	Для головных устройств, которые возвращаются в заводское меню, даже если StradaOS — лаунчер. Использует спец. возможности StradaOS
 Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.	Начиная с Android 10 приложение может само открыться при включении, только если у него есть разрешение «Поверх других приложений». StradaOS использует его только для этого.\n\nВ открывшемся окне найдите StradaOS и включите.
 Abrir el ajuste	Открыть настройку
-Esta pantalla no tiene ese ajuste	На этом экране нет такой настройки
-Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Некоторые экраны открывают заводское меню при включении или по кнопке Домой, даже если StradaOS — лаунчер. С этой функцией StradaOS сам возвращается, когда появляется это меню.\n\nДля этого Android просит включить спец. возможности StradaOS («Обложка Android Auto»). Он не читает то, что вы вводите, и ничего не сохраняет и не отправляет. Чтобы войти в заводское меню: Настройки → Система → Открыть заводской лаунчер.
+Esta pantalla no tiene ese ajuste	На этом головном устройстве нет такой настройки
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Некоторые головные устройства открывают заводское меню при включении или по кнопке Домой, даже если StradaOS — лаунчер. С этой функцией StradaOS сам возвращается, когда появляется это меню.\n\nДля этого Android просит включить спец. возможности StradaOS («Обложка Android Auto»). Он не читает то, что вы вводите, и ничего не сохраняет и не отправляет. Чтобы войти в заводское меню: Настройки → Система → Открыть заводской лаунчер.
 Abrir Accesibilidad	Открыть спец. возможности
-Pantalla TW (com.tw.bt): no aplica	Экран TW (com.tw.bt): не применимо
-Pantalla TW (com.tw.bt): pedidos {} · avisos {}	Экран TW (com.tw.bt): запросов {} · сообщений {}
-Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	Экран TW (com.tw.bt): запросов {} · сообщений {}, последнее {} с назад: {}
+Pantalla TW (com.tw.bt): no aplica	Головное устройство TW (com.tw.bt): не применимо
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	Головное устройство TW (com.tw.bt): запросов {} · сообщений {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	Головное устройство TW (com.tw.bt): запросов {} · сообщений {}, последнее {} с назад: {}
 botones por el servicio del equipo: {}	кнопки через службу устройства: {}
 no disponible	недоступно
 sin permiso	нет разрешения
