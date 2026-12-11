@@ -1935,7 +1935,6 @@ Se guarda en StradaDiag/caratulas.txt	Сохранено в StradaDiag/caratulas
 # карта: навигация к этому месту и положение транспортного средства (#68)
 Navegar hasta aquí	Проложить маршрут сюда
 Posición del carro	Положение автомобиля
-Abajo: al navegar ves más camino por delante (con el mapa según tu dirección)	Внизу: при навигации видно больше дороги впереди (когда карта повёрнута по направлению движения)
 Centro	По центру
 Abajo	Внизу
 # 2.38: bienvenida (#80, #48) y exportar la app Bluetooth de fábrica (#79)
