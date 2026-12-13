@@ -17,7 +17,20 @@ public class Modern {
         String[] all = android.os.Build.VERSION.SDK_INT >= 33
                 ? new String[]{Manifest.permission.ACCESS_FINE_LOCATION, "android.permission.READ_MEDIA_IMAGES"}
                 : new String[]{Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.READ_EXTERNAL_STORAGE};
+        // Versión Play: en Android 11+ los archivos se eligen con el selector de Android (sin permisos de almacenamiento;
+        // Play no deja a un launcher los de fotos y videos). Android 6 a 10 sigue leyendo la memoria como siempre.
+        if (Canal.PLAY) all = android.os.Build.VERSION.SDK_INT >= 30
+                ? new String[]{Manifest.permission.ACCESS_FINE_LOCATION}
+                : new String[]{Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.READ_EXTERNAL_STORAGE};
         for (String p : all) if (a.checkSelfPermission(p) != PackageManager.PERMISSION_GRANTED) need.add(p);
+        // Versión Play (targetSdk 36): Android 12+ pide aparte el Bluetooth (música, escáner OBD-II) y Android 13+ las
+        // notificaciones (la del monitor del vehículo). La de GitHub (targetSdk 28) los tiene al instalar.
+        if (Canal.PLAY) {
+            java.util.ArrayList<String> more = new java.util.ArrayList<String>();
+            if (android.os.Build.VERSION.SDK_INT >= 31) more.add("android.permission.BLUETOOTH_CONNECT");
+            if (android.os.Build.VERSION.SDK_INT >= 33) more.add("android.permission.POST_NOTIFICATIONS");
+            for (String p : more) if (a.checkSelfPermission(p) != PackageManager.PERMISSION_GRANTED) need.add(p);
+        }
         if (need.isEmpty()) return true;
         a.requestPermissions(need.toArray(new String[0]), req);
         return false;
@@ -58,6 +71,12 @@ public class Modern {
     public static boolean notificationAccess(Context c) {
         String s = Settings.Secure.getString(c.getContentResolver(), "enabled_notification_listeners");
         return s != null && s.contains(c.getPackageName());
+    }
+
+    /** «Mostrar sobre otras apps» (Android 6+): en Android 10+ es lo que deja abrirse solo al encender (2.47). */
+    public static boolean canOverlay(Context c) {
+        try { return android.os.Build.VERSION.SDK_INT < 23 || Settings.canDrawOverlays(c); }
+        catch (Throwable e) { return true; }
     }
 
     /** Android 10+: ventana del sistema «¿Usar StradaOS como app de inicio?». Devuelve false si no se pudo pedir. */

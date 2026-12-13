@@ -93,7 +93,7 @@ Quitar la foto	إزالة الصورة
 Elegir foto	اختيار صورة
 Foto del vehículo	صورة المركبة
 ¿De dónde sacamos la foto?	من أين نأخذ الصورة؟
-Consejo: usa una foto del carro de lado o de frente con fondo liso (blanco, gris o cielo). El fondo se quita solo.	نصيحة: استخدم صورة للسيارة من الجانب أو من الأمام على خلفية سادة (بيضاء أو رمادية أو سماء). تُزال الخلفية تلقائياً.
+Consejo: usa una foto del carro de lado o de frente. Se usa tal cual, así que se ve mejor recortada (PNG sin fondo) o con un fondo liso.	نصيحة: استخدم صورة للسيارة من الجانب أو من الأمام. تُستخدم كما هي، لذا تبدو أفضل مقصوصة (PNG بلا خلفية) أو على خلفية سادة.
 Memoria / USB	الذاكرة / USB
 Galería	المعرض
 Elige la foto	اختر الصورة
@@ -1931,7 +1931,6 @@ Se guarda en StradaDiag/caratulas.txt	يُحفظ في StradaDiag/caratulas.txt
 # mapa: navegar hasta aquí y posición del carro (#68)
 Navegar hasta aquí	التنقّل إلى هنا
 Posición del carro	موضع السيارة
-Abajo: al navegar ves más camino por delante (con el mapa según tu dirección)	أسفل: أثناء التنقل ترى جزءًا أكبر من الطريق أمامك (مع الخريطة حسب اتجاهك)
 Centro	الوسط
 Abajo	أسفل
 # 2.38: bienvenida (#80, #48) y exportar la app Bluetooth de fábrica (#79)
@@ -1999,6 +1998,351 @@ Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemo
 Descarga oficial	التنزيل الرسمي
 StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS مجاني. نزّله فقط من GitHub أو من موقعنا
 StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS مجاني ولا يُباع. المصادر الرسمية الوحيدة هي GitHub (github.com/lordnordic-debug/StradaOS) وموقعنا:
+# 2.42 (Bloque 28): opciones según el tema, Personalización y Ajustes en grupos
+Con {} el reproductor va sobre el mapa	في {} يكون المشغّل فوق الخريطة
+Con {} las tarjetas tienen un lugar fijo	في {} للبطاقات مكان ثابت
+{} siempre muestra tu vehículo	{} يعرض سيارتك دائمًا
+{} no tiene tarjeta del vehículo	{} لا يحتوي على بطاقة السيارة
+{} tiene su propio velocímetro	{} له عدّاد سرعة خاص به
+Con {} se navega con «Ir a…» del mapa	في {} تتم الملاحة عبر «اذهب إلى…» في الخريطة
+La barra de {} no tiene espacio para los nombres	شريط {} لا يتسع للأسماء
+{} tiene su propia tarjeta de mantenimientos	{} له بطاقة صيانة خاصة به
+Tema en uso: {}	السمة المستخدمة: {}
+Las opciones atenuadas no cambian nada con este tema. Vuelven a funcionar si cambias de tema.	الخيارات الباهتة لا تغيّر شيئًا مع هذه السمة. تعود للعمل إذا غيّرت السمة.
+Cambiar tema	تغيير السمة
+Con un tema premium, la barra se ve o se oculta. El lado está aquí debajo si el tema lo permite	مع سمة مميزة، يظهر الشريط أو يختفي. جانبه في الأسفل إن سمحت السمة
+Visible	ظاهر
+Lado de la barra	جانب الشريط
+Del lado del conductor (volante a la derecha: Derecha)	في جانب السائق (المقود على اليمين: اليمين)
+Con {}, Muy grande y Enorme se ven como Grande	في {}، يبدو «كبير جدًا» و«ضخم» مثل «كبير»
+Botones del mapa	أزرار الخريطة
+Ajustes de {}	إعدادات {}
+Pantalla	الشاشة
+Tu carro	سيارتك
+Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de StradaOS siguen siendo gratis.	Aurora وCobalto مجانيتان. تُفتح السمات الأخرى بتبرع قدره 5 دولارات، أو 8 دولارات لسمتين. تبقى كل ميزات StradaOS مجانية.
+Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de StradaOS siguen siendo gratis.	Aurora وCobalto مجانيتان. تُفتح السمات الأخرى بتبرع. تبقى كل ميزات StradaOS مجانية.
+Quitar	إزالة
+Ver más	المزيد
+Vista del mapa	عرض الخريطة
+3D: el mapa se inclina y ves más camino por delante (mejor con «Según tu dirección»). Si la pantalla va lenta, vuelve a 2D	ثلاثي الأبعاد: تميل الخريطة فترى طريقًا أكثر أمامك (أفضل مع «حسب اتجاهك»). إذا أصبحت الشاشة بطيئة، ارجع إلى ثنائي الأبعاد
+Nombre de la calle	اسم الشارع
+Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map; si no, se pregunta por internet	أسفل السيارة، كما في Waze. مع الخريطة بلا اتصال يُقرأ من ملف .map؛ وإلا يُطلب عبر الإنترنت
+Mapa en 3D (inclinado) y nombre de la calle	خريطة ثلاثية الأبعاد (مائلة) واسم الشارع
+nombre de la calle desde el mapa sin conexión	اسم الشارع من الخريطة بلا اتصال
+nombre de la calle por internet (Photon)	اسم الشارع عبر الإنترنت (Photon)
+# 2.44: pantalla del celular (StradaOS Link)
+Pantalla del celular	شاشة الهاتف
+Ampliar	تكبير
+Ajustes de la pantalla del celular	إعدادات شاشة الهاتف
+Apagada en Ajustes → Conexión	متوقفة في الإعدادات ← الاتصال
+Buscando celulares en la red…	جارٍ البحث عن هواتف في الشبكة…
+Esta pantalla: %s	هذه الشاشة: %s
+Mira y usa tu celular aquí: mapas, música o la app que quieras	شاهد هاتفك واستخدمه هنا: الخرائط أو الموسيقى أو أي تطبيق تريده
+Sin red: conecta la pantalla al Wi-Fi	لا توجد شبكة: وصّل الشاشة بشبكة Wi-Fi
+iPhone: por ahora no. Con iPhone usa CarPlay (adaptador); con Android también puedes usar Android Auto.	iPhone: ليس الآن. مع iPhone استخدم CarPlay (محوّل)؛ ومع Android يمكنك أيضًا استخدام Android Auto.
+Instala StradaOS Link	ثبّت StradaOS Link
+En tu celular Android (5 o más nuevo): escanea el código o entra a la página de StradaOS.	على هاتف Android لديك (الإصدار 5 أو أحدث): امسح الرمز أو ادخل إلى صفحة StradaOS.
+Conecta los dos a la misma red	وصّل الجهازين بالشبكة نفسها
+Lo más fácil: la pantalla se conecta al punto de acceso (hotspot) del celular.	الأسهل: تتصل الشاشة بنقطة الاتصال (hotspot) في الهاتف.
+Toca «Transmitir» en el celular	اضغط «بث» على الهاتف
+Android te pide permiso cada vez. El sonido sigue por el Bluetooth del carro.	يطلب Android الإذن في كل مرة. ويستمر الصوت عبر بلوتوث السيارة.
+Versión de StradaOS Link distinta: actualiza las dos apps	إصدار StradaOS Link مختلف: حدّث التطبيقين
+Esa app no es StradaOS Link oficial	هذا التطبيق ليس StradaOS Link الرسمي
+Mira tu celular Android aquí con la app StradaOS Link, por Wi-Fi	شاهد هاتف Android هنا عبر تطبيق StradaOS Link، عبر Wi-Fi
+Abrir el panel del celular	فتح لوحة الهاتف
+También con la pestaña del borde o un botón «Celular» en la barra	أيضًا من اللسان على الحافة أو زر «الهاتف» في الشريط
+Del lado contrario al panel del vehículo	في الجهة المقابلة للوحة المركبة
+Dirección de esta pantalla	عنوان هذه الشاشة
+Por si el celular no la encuentra solo: escríbela en StradaOS Link	إذا لم يجدها الهاتف تلقائيًا: اكتبها في StradaOS Link
+Sin red	لا توجد شبكة
+Descargar StradaOS Link	تنزيل StradaOS Link
+La app gratis para el celular (Android 5 o más nuevo)	التطبيق المجاني للهاتف (Android 5 أو أحدث)
+Instala StradaOS Link en tu celular Android para ver su pantalla aquí.	ثبّت StradaOS Link على هاتف Android لترى شاشته هنا.
+Celular conectado: ábrelo con la pestaña del borde	الهاتف متصل: افتحه من اللسان على الحافة
+Enciende «Pantalla del celular» para usar StradaOS Link	شغّل «شاشة الهاتف» لاستخدام StradaOS Link
+Tarjetas junto al celular	بطاقات بجانب الهاتف
+Clima, velocidad y accesos directos al lado del video	الطقس والسرعة والاختصارات بجانب الفيديو
+Pasar el sonido al Bluetooth	تحويل الصوت إلى البلوتوث
+Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	عند توصيل الهاتف يفتح «صوت البلوتوث» لحظة ليخرج الصوت من السيارة
+Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	أثناء القيادة، استخدم شاشة الهاتف للخرائط والموسيقى والمكالمات فقط. لا تشاهد مقاطع الفيديو ولا تلعب الألعاب: فهذا خطير وممنوع في كثير من الدول.
+Atrás	رجوع
+Inicio	الرئيسية
+Recientes	الحديثة
+Actualiza StradaOS Link para tocar el celular desde aquí	حدّث StradaOS Link للتحكم في الهاتف من هنا
+Tu celular necesita Android 7 o más nuevo para tocarlo desde aquí	يحتاج هاتفك إلى Android 7 أو أحدث للتحكم فيه من هنا
+Para tocar el celular desde aquí, activa el control táctil en StradaOS Link	للتحكم في الهاتف من هنا، فعّل التحكم باللمس في StradaOS Link
+Girar el celular	تدوير الهاتف
+Para girar el celular desde aquí, permite «Mostrar sobre otras apps» en StradaOS Link	لتدوير الهاتف من هنا، اسمح بـ«الظهور فوق التطبيقات الأخرى» في StradaOS Link
+Celular en horizontal: las apps que solo funcionan en vertical pueden verse raras	الهاتف بالوضع الأفقي: التطبيقات التي تعمل بالوضع العمودي فقط قد تبدو غريبة
+Celular como estaba	الهاتف كما كان
+Sin celular	لا يوجد هاتف
+Fondo de Mirage Glass	خلفية Mirage Glass
+Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	تظهر خلف الزجاج. اختر واحدة مضمّنة أو صورة خاصة بك.
+Líquido	سائل
+Boreal	شفق
+Océano	محيط
+Dunas	كثبان
+Neón	نيون
+Bosque	غابة
+Tu imagen	صورتك
+Memoria o USB	الذاكرة أو USB
+Elegir imagen…	اختيار صورة…
+Vidrio	الزجاج
+Suave	خفيف
+Fuerte	قوي
+Oscurecer el fondo	تعتيم الخلفية
+Un poco	قليلًا
+Fondo	الخلفية
+Detrás del vidrio. También tocando sostenido un espacio libre del inicio	خلف الزجاج. أيضًا بالضغط المطوّل على مساحة فارغة في الشاشة الرئيسية
+Ventana del celular	نافذة الهاتف
+Sin celular conectado muestra el mapa en vivo	بدون هاتف متصل تعرض الخريطة المباشرة
+Con {} la ventana muestra el mapa o tu celular	في {} تعرض النافذة الخريطة أو هاتفك
+Máx	العظمى
+Mín	الصغرى
+Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de StradaOS Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.	بطاقات زجاجية فوق الخلفية التي تختارها (9 مضمّنة أو صورتك الخاصة). نافذة هاتف StradaOS Link على أحد الجانبين، وبدون هاتف تعرض الخريطة المباشرة. الساعة والطقس وعدّاد السرعة بأنماطه الثلاثة والمشغّل مع غلاف الألبوم خلف الزجاج. اضغط مطوّلًا على مساحة فارغة من الخلفية لتغييرها.
+Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de StradaOS siguen siendo gratis.	أورورا وكوبالتو مجانيان. أما الباقي فيُشترى مرة واحدة من Google Play. تبقى كل ميزات StradaOS مجانية.
+StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	StradaOS مجاني. نزّله فقط من Google Play أو GitHub أو موقعنا
+Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:	المصادر الرسمية الوحيدة لـ StradaOS هي Google Play وGitHub (github.com/lordnordic-debug/StradaOS) وموقعنا. هذا StradaOS على Google Play:
+Si te gusta usar StradaOS, dale una estrella en GitHub.	إذا أعجبك StradaOS، امنحه نجمة على GitHub.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	لتثبيته، افتح «{}» بمدير الملفات في الشاشة.
+Agregar carpeta…	إضافة مجلد…
+Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	اختر مجلد مقاطع الفيديو (في الذاكرة أو على ذاكرة USB) من الإعدادات ← الخريطة والطقس ← مجلد الفيديوهات.
+Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	المس لاختيار مجلد مقاطع الفيديو (في الذاكرة أو على ذاكرة USB)
+No se pudo abrir la carpeta	تعذّر فتح المجلد
+Restaurar compras de Google Play	استعادة مشتريات Google Play
+Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	دفعتك قيد الانتظار. عندما تؤكدها Google يُفتح السمة تلقائيًا.
+Revisar ahora	تحقق الآن
+Conectando con Google Play…	جارٍ الاتصال بـ Google Play…
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	اشترِ {} مرة واحدة عبر Google Play. ستكون لك إلى الأبد على كل الشاشات والهواتف بحساب Google الخاص بك.
+Todas las funciones de StradaOS siguen siendo gratis.	كل ميزات StradaOS تبقى مجانية.
+Comprar · {}	شراء · {}
+Comprar	شراء
+Restaurar compras	استعادة المشتريات
+Pago pendiente	الدفع قيد الانتظار
+{} es tuyo. Gracias por apoyar StradaOS.	{} أصبحت لك. شكرًا لدعمك StradaOS.
+Buscando tus compras en Google Play…	جارٍ البحث عن مشترياتك في Google Play…
+No encontramos temas comprados con esta cuenta de Google.	لم نجد سمات مشتراة بحساب Google هذا.
+Listo: tienes 1 tema comprado.	تم: لديك سمة واحدة مشتراة.
+Listo: tienes {} temas comprados.	تم: لديك {} سمات مشتراة.
+Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	هذه السمة غير معروضة للبيع في Google Play بعد. حاول لاحقًا.
+No hay conexión con Google Play. Revisa el internet e inténtalo de nuevo.	لا يوجد اتصال بـ Google Play. تحقق من الإنترنت وحاول مرة أخرى.
+Google Play no está disponible en este dispositivo o en esta cuenta. Abre Play Store, inicia sesión y vuelve a intentarlo.	Google Play غير متاح على هذا الجهاز أو الحساب. افتح متجر Play وسجّل الدخول ثم حاول مرة أخرى.
+Google Play no pudo completar la compra. Inténtalo de nuevo; no se te cobró nada.	تعذّر على Google Play إتمام الشراء. حاول مرة أخرى؛ لم يتم خصم أي مبلغ.
+Detalle	التفاصيل
+En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	على هاتف Android لديك (الإصدار 5 أو أحدث): امسح الرمز أو ابحث عنه في Google Play.
+Quitar una carpeta…	إزالة مجلد…
+StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.	سيتوقف StradaOS عن رؤية الفيديوهات في هذا المجلد. لن تُحذف الفيديوهات.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	هذه الشاشة لا تتضمن Android Auto مدمجاً.\n\nثبّت تطبيق «Open Headunit»: متوفر على Google Play ومجاناً أيضاً في صفحته على GitHub. ثم وصّل الهاتف بكابل USB.
+Ver la página	عرض الصفحة
+Descárgala e instálala en esta pantalla.	نزّله وثبّته على هذه الشاشة.
+Guarda información de las apps de audio en la carpeta Download	يحفظ معلومات تطبيقات الصوت في مجلد Download
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/StradaOS	في كل مرة تغيّر شيئاً تُحدَّث نسخة في مجلد Download/StradaOS
+Estado de la luz del motor y monitores	حالة لمبة المحرك والمراقبات
+Estado del sistema de combustible	حالة نظام الوقود
+Carga del motor (%)	حمل المحرك (%)
+Temperatura del refrigerante (°C)	حرارة سائل التبريد (°C)
+Corrección corta de mezcla, banco 1 (%)	تصحيح الخليط القصير، البنك 1 (%)
+Corrección larga de mezcla, banco 1 (%)	تصحيح الخليط الطويل، البنك 1 (%)
+Corrección corta de mezcla, banco 2 (%)	تصحيح الخليط القصير، البنك 2 (%)
+Corrección larga de mezcla, banco 2 (%)	تصحيح الخليط الطويل، البنك 2 (%)
+Presión de combustible (kPa)	ضغط الوقود (kPa)
+Presión del múltiple de admisión MAP (kPa)	ضغط مشعب السحب MAP (kPa)
+Velocidad (km/h)	السرعة (km/h)
+Avance del encendido (°)	تقديم الإشعال (°)
+Temperatura del aire de admisión (°C)	حرارة هواء السحب (°C)
+Flujo de aire MAF (g/s)	تدفق الهواء MAF (g/s)
+Posición del acelerador (%)	وضع دواسة الوقود (%)
+Sensores de oxígeno presentes	حساسات الأكسجين الموجودة
+Sensor de oxígeno 1 (banco 1)	حساس الأكسجين 1 (البنك 1)
+Sensor de oxígeno 2 (banco 1)	حساس الأكسجين 2 (البنك 1)
+Sensor de oxígeno 3	حساس الأكسجين 3
+Sensor de oxígeno 4	حساس الأكسجين 4
+Norma OBD del vehículo	معيار OBD للمركبة
+Tiempo desde el arranque (s)	الوقت منذ تشغيل المحرك (s)
+Distancia con la luz del motor encendida (km)	المسافة مع إضاءة لمبة المحرك (km)
+Presión del riel de combustible (kPa)	ضغط مجرى الوقود (kPa)
+Sensor de oxígeno de banda ancha 1	حساس الأكسجين واسع النطاق 1
+EGR comandada (%)	EGR المطلوب (%)
+Purga EVAP comandada (%)	تنظيف EVAP المطلوب (%)
+Nivel de combustible (%)	مستوى الوقود (%)
+Arranques desde que se borraron los códigos	مرات التشغيل منذ مسح الأكواد
+Distancia desde que se borraron los códigos (km)	المسافة منذ مسح الأكواد (km)
+Presión de vapor EVAP (Pa)	ضغط بخار EVAP (Pa)
+Presión barométrica (kPa)	الضغط الجوي (kPa)
+Sensor de oxígeno de banda ancha 1 (corriente)	حساس الأكسجين واسع النطاق 1 (التيار)
+Temperatura del catalizador, banco 1 (°C)	حرارة المحفز، البنك 1 (°C)
+Temperatura del catalizador, banco 1 sensor 2 (°C)	حرارة المحفز، البنك 1 الحساس 2 (°C)
+Estado de los monitores en este ciclo	حالة المراقبات في هذه الدورة
+Voltaje del computador (V)	جهد وحدة التحكم (V)
+Carga absoluta (%)	الحمل المطلق (%)
+Relación aire/combustible comandada	نسبة الهواء/الوقود المطلوبة
+Posición relativa del acelerador (%)	الوضع النسبي لدواسة الوقود (%)
+Temperatura exterior (°C)	درجة الحرارة الخارجية (°C)
+Posición absoluta del acelerador B (%)	الوضع المطلق لدواسة الوقود B (%)
+Posición del pedal D (%)	وضع الدواسة D (%)
+Posición del pedal E (%)	وضع الدواسة E (%)
+Acelerador comandado (%)	الخانق المطلوب (%)
+Tiempo con la luz del motor encendida (min)	الوقت مع إضاءة لمبة المحرك (min)
+Tiempo desde que se borraron los códigos (min)	الوقت منذ مسح الأكواد (min)
+Tipo de combustible	نوع الوقود
+Porcentaje de etanol (%)	نسبة الإيثانول (%)
+Corrección corta de la sonda O2 secundaria, banco 1 (%)	تصحيح قصير لحساس O2 الثانوي، البنك 1 (%)
+Corrección larga de la sonda O2 secundaria, banco 1 (%)	تصحيح طويل لحساس O2 الثانوي، البنك 1 (%)
+Posición relativa del pedal (%)	الوضع النسبي للدواسة (%)
+Batería híbrida (%)	البطارية الهجينة (%)
+Temperatura del aceite del motor (°C)	حرارة زيت المحرك (°C)
+Avance de inyección (°)	توقيت الحقن (°)
+Consumo de combustible (L/h)	استهلاك الوقود (L/h)
+Torque pedido (%)	عزم الدوران المطلوب (%)
+Torque real (%)	عزم الدوران الفعلي (%)
+Torque de referencia (Nm)	عزم الدوران المرجعي (Nm)
+Odómetro (km)	عداد المسافات (km)
+%d códigos	%d أكواد
+lazo abierto (motor frío)	حلقة مفتوحة (محرك بارد)
+lazo cerrado (normal)	حلقة مغلقة (طبيعي)
+lazo abierto (carga o freno motor)	حلقة مفتوحة (حمل أو فرملة بالمحرك)
+lazo abierto por falla	حلقة مفتوحة بسبب عطل
+lazo cerrado con falla de sensor	حلقة مغلقة مع عطل في حساس
+OBD y OBD-II	OBD و OBD-II
+EOBD (Europa)	EOBD (أوروبا)
+EOBD y OBD-II	EOBD و OBD-II
+EOBD, OBD y OBD-II	EOBD و OBD و OBD-II
+JOBD (Japón)	JOBD (اليابان)
+tipo	النوع
+Informe OBD-II de StradaOS	تقرير OBD-II من StradaOS
+Voltaje en el conector	الجهد في الموصل
+el auto no lo entrega	السيارة لا توفره
+Datos estándar que entrega el auto (modo 01)	البيانات القياسية التي توفرها السيارة (الوضع 01)
+sin respuesta	لا توجد استجابة
+%d datos estándar.	%d من البيانات القياسية.
+Monitores de emisiones (✓ listo, ✗ incompleto)	مراقبات الانبعاثات (✓ جاهز، ✗ غير مكتمل)
+Información (modo 09)	المعلومات (الوضع 09)
+PIDs disponibles	معرفات PID المتاحة
+Calibración	المعايرة
+Nombre del computador	اسم وحدة التحكم
+Datos propios de la marca (crudos)	بيانات خاصة بالشركة المصنعة (خام)
+Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compara estos bytes con lo que muestra Torque.	للعثور على قيمة (مثل حرارة زيت ناقل الحركة)، قارن هذه البايتات بما يعرضه Torque.
+(El auto no usa CAN: estas lecturas no se prueban en este protocolo.)	(السيارة لا تستخدم CAN: لا تُجرَّب هذه القراءات بهذا البروتوكول.)
+motor	المحرك
+caja automática	ناقل الحركة الأوتوماتيكي
+Falta el permiso «Mostrar sobre otras apps»: toca para darlo	ينقص إذن «الظهور فوق التطبيقات الأخرى»: المس لمنحه
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	للشاشات التي تبدأ دائمًا بقائمة المصنع. في Android 10 أو أحدث يطلب «الظهور فوق التطبيقات الأخرى»
+Para pantallas que siempre arrancan en su menú de fábrica	للشاشات التي تبدأ دائمًا بقائمة المصنع
+Volver a StradaOS al tocar Inicio	العودة إلى StradaOS عند الضغط على الرئيسية
+Falta activar la Accesibilidad de StradaOS: toca para abrirla	لم يتم تفعيل إمكانية الوصول لـ StradaOS بعد: المس لفتحها
+Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	للشاشات التي تعود إلى قائمة المصنع حتى لو كان StradaOS هو الواجهة. يستخدم إمكانية الوصول لـ StradaOS
+Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.	منذ Android 10، لا يمكن لتطبيق أن يفتح تلقائيًا عند التشغيل إلا إذا كان لديه إذن «الظهور فوق التطبيقات الأخرى». يستخدمه StradaOS لذلك فقط.\n\nفي النافذة التي تُفتح، ابحث عن StradaOS وفعّله.
+Abrir el ajuste	فتح الإعداد
+Esta pantalla no tiene ese ajuste	هذه الشاشة لا تحتوي على هذا الإعداد
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	بعض الشاشات تفتح قائمة المصنع عند التشغيل أو عند الضغط على الرئيسية حتى لو كان StradaOS هو الواجهة. بهذا الخيار يعود StradaOS تلقائيًا عند ظهور تلك القائمة.\n\nلرؤية ذلك، يطلب Android تفعيل إمكانية الوصول لـ StradaOS («غلاف ألبوم Android Auto»). لا يقرأ ما تكتبه ولا يحفظ أو يرسل أي شيء. للدخول إلى قائمة المصنع: الإعدادات ← النظام ← فتح واجهة المصنع.
+Abrir Accesibilidad	فتح إمكانية الوصول
+Pantalla TW (com.tw.bt): no aplica	شاشة TW (com.tw.bt): لا ينطبق
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	شاشة TW (com.tw.bt): طلبات {} · رسائل {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	شاشة TW (com.tw.bt): طلبات {} · رسائل {}، آخرها قبل {} ث: {}
+botones por el servicio del equipo: {}	الأزرار عبر خدمة الجهاز: {}
+no disponible	غير متاح
+sin permiso	بدون إذن
+TW: botón {} por el servicio del equipo	TW: زر {} عبر خدمة الجهاز
+siguiente	التالي
+anterior	السابق
+play/pausa	تشغيل/إيقاف مؤقت
+Inicio: apareció {} y se volvió a StradaOS	الرئيسية: ظهر {} وتمت العودة إلى StradaOS
+luz encendida	اللمبة مضاءة
+luz apagada	اللمبة مطفأة
+1 código	كود واحد
+Abajo: ves más camino por delante, con o sin ruta (con el mapa según tu dirección)	أسفل: ترى مزيدًا من الطريق أمامك، مع مسار أو بدونه (مع توجيه الخريطة حسب اتجاهك)
+Satélites: el GPS no ha informado ninguno	الأقمار الصناعية: لم يبلغ GPS عن أي قمر
+Satélites: {} a la vista · {} en uso	الأقمار الصناعية: {} مرئية · {} مستخدمة
+Satélites: {} a la vista · {} en uso (hace {} s)	الأقمار الصناعية: {} مرئية · {} مستخدمة (منذ {} ث)
+Alerta de velocidad	تنبيه السرعة
+Aviso rojo en la pantalla al llegar a esta velocidad, con o sin ruta	تحذير أحمر على الشاشة عند الوصول إلى هذه السرعة، مع مسار أو بدونه
+Sonido de la alerta	صوت التنبيه
+Un pitido al pasarla y cada 15 s mientras sigas por encima	صفارة عند تجاوزها وكل 15 ث ما دمت فوقها
+Más de {}	أكثر من {}
+Límites y alertas de vía	حدود السرعة وتنبيهات الطريق
+Límite de velocidad de la vía	حد السرعة على الطريق
+La señal con el límite de la calle por donde vas, con o sin ruta. Los datos son de OpenStreetMap y necesitan internet la primera vez que pasas por un camino; si la vía no tiene el límite cargado, no sale	إشارة حد السرعة للشارع الذي تسير فيه، مع مسار أو بدونه. البيانات من OpenStreetMap وتحتاج إلى الإنترنت أول مرة تمر فيها بطريق؛ إذا لم يكن حد السرعة مسجلاً للطريق فلن تظهر
+Sonido al pasarte del límite	صوت عند تجاوز الحد
+La señal se pone roja al pasarte	تتحول الإشارة إلى الأحمر عند التجاوز
+Sin sonido	بدون صوت
+Un pitido	صفارة واحدة
+Un pitido y luego repetido	صفارة واحدة ثم متكررة
+Pitido repetido desde	صفارة متكررة من
+Cada 5 s mientras vayas así de rápido por encima del límite	كل 5 ث ما دمت فوق الحد بهذا القدر
+Alertas de vía	تنبيهات الطريق
+Un aviso antes de llegar a radares, pasos de tren y otros puntos de la vía, con o sin ruta (OpenStreetMap, con internet)	تنبيه قبل كاميرات السرعة ومعابر السكك الحديدية ونقاط أخرى على الطريق، مع مسار أو بدونه (OpenStreetMap، يحتاج إلى الإنترنت)
+Radares de velocidad	كاميرات السرعة
+Pasos a nivel (tren)	معابر السكك الحديدية
+Reductores de velocidad	مطبات السرعة
+Peajes	رسوم الطرق
+Túneles	الأنفاق
+Solo cuando vas a más de 25 km/h	فقط عندما تتجاوز 25 كم/س
+Solo cuando vas a más de 15 mph	فقط عندما تتجاوز 15 ميل/س
+Cómo avisar	طريقة التنبيه
+El aviso siempre sale en la pantalla	يظهر التنبيه دائمًا على الشاشة
+Solo en la pantalla	على الشاشة فقط
+Con un pitido	بصفارة
+Con voz	بالصوت
+Cuándo avisar	متى ينبّه
+Según tu velocidad: unos segundos antes de llegar	حسب سرعتك: قبل الوصول ببضع ثوانٍ
+Antes	مبكرًا
+Vías guardadas	الطرق المحفوظة
+Para usarlas sin internet. Toca para borrarlas	لاستخدامها بدون إنترنت. اضغط لحذفها
+1 zona	منطقة واحدة
+{} zonas	{} مناطق
+Radar de velocidad	كاميرا سرعة
+Paso a nivel	معبر سكة حديد
+Reductor de velocidad	مطب سرعة
+Peaje	رسوم طريق
+Túnel	نفق
+Paso a nivel adelante	معبر سكة حديد أمامك
+Reductor de velocidad adelante	مطب سرعة أمامك
+Peaje adelante	رسوم طريق أمامك
+Túnel adelante	نفق أمامك
+# 2.49
+Calles que cruzan	الشوارع المتقاطعة
+Globos con el nombre de las calles que vas a cruzar, como en Google Maps. Salen del archivo .map o, sin él, de OpenStreetMap por internet	ملصقات بأسماء الشوارع التي ستعبرها، كما في خرائط Google. تأتي من ملف .map أو، بدونه، من OpenStreetMap عبر الإنترنت
+Usar el mapa de internet si hay conexión	استخدام خريطة الإنترنت عند الاتصال
+El archivo .map queda de respaldo para cuando no hay internet. Apagado: dentro del área del archivo se usa siempre el archivo	يبقى ملف .map احتياطيًا عند عدم وجود إنترنت. عند الإيقاف: داخل منطقة الملف يُستخدم الملف دائمًا
+# 2.49 r2
+Alejar con la velocidad	التصغير مع السرعة
+Automático: en mapas pequeños o en 3D se aleja poco y solo en carretera. Siempre: como antes. Nunca: el mapa queda cerca	تلقائي: في الخرائط الصغيرة أو بوضع ثلاثي الأبعاد يصغّر قليلًا وعلى الطريق السريع فقط. دائمًا: كما في السابق. أبدًا: تبقى الخريطة قريبة
+Siempre	دائمًا
+Nunca	أبدًا
+Música de la pantalla	موسيقى الشاشة
+# 2.49 r3
+Cómo suenan los pitidos	كيف تُسمع الصفارات
+Como la navegación: baja la música o la radio un momento y luego sigue. Si no oyes el pitido o la radio se calla, prueba la otra	مثل الملاحة: تخفض الموسيقى أو الراديو لحظة ثم تستمر. إذا لم تسمع الصفارة أو صمت الراديو، جرّب الخيار الآخر
+Como la navegación	مثل الملاحة
+Como notificación (antes)	مثل الإشعار (سابقًا)
+Probar el pitido	تجربة الصفارة
+Suena como al pasarte del límite	مثل الصوت عند تجاوز الحد
+Estilo del mapa de día	نمط الخريطة نهارًا
+Cuando el mapa está claro. Limpio: casi sin colores. Contraste: calles y nombres más marcados	عندما تكون الخريطة فاتحة. نظيف: ألوان قليلة جدًا. تباين: شوارع وأسماء أوضح
+Estilo del mapa de noche	نمط الخريطة ليلًا
+Cuando el mapa está oscuro. Medianoche: casi negro, sin brillos. Contraste: calles y nombres más marcados	عندما تكون الخريطة داكنة. منتصف الليل: شبه أسود، بلا وهج. تباين: شوارع وأسماء أوضح
+Limpio	نظيف
+Medianoche	منتصف الليل
+Contraste	تباين
+Quitar la alerta	إخفاء التنبيه
+Se quita sola (y deja de pitar) tras este tiempo por encima; vuelve si bajas y la pasas otra vez	يختفي وحده (ويتوقف الصفير) بعد هذه المدة فوق السرعة؛ ويعود إذا أبطأت ثم تجاوزتها مرة أخرى
+No, mientras sigas por encima	لا، ما دمت فوقها
+A los 30 s	بعد 30 ث
+Al minuto	بعد دقيقة
+Cobalto con tu color de acento	Cobalto بلون التمييز الخاص بك
+El brillo, el vidrio de las tarjetas y la barra toman este color en vez del azul	يأخذ التوهج وزجاج البطاقات والشريط هذا اللون بدل الأزرق
+Sonido del saludo	صوت التحية
+Si el saludo no suena, prueba «Como la navegación» y toca «Ver la bienvenida»	إذا لم تُسمع التحية، جرّب «مثل الملاحة» واضغط «مشاهدة الترحيب»
+Última vez: {}	آخر مرة: {}
+empezó	بدأ
+terminó	انتهى
+error del motor de voz	خطأ في محرك الصوت
+enviada al motor de voz, sin respuesta	أُرسل إلى محرك الصوت، بلا رد
+Como la música	مثل الموسيقى
+Bluetooth con la misma canción de otra fuente: {}	بلوتوث بنفس أغنية مصدر آخر: {}
+Nombres siempre al derecho	الأسماء دائمًا معتدلة
+Calles, barrios y lugares se leen derechos al girar o inclinar el mapa. Si la pantalla va lenta, apágalo	تبقى أسماء الشوارع والأحياء والأماكن معتدلة عند تدوير الخريطة أو إمالتها. إذا أصبحت الشاشة بطيئة، أوقفه
+Nombres al derecho: {} ms por cuadro	الأسماء المعتدلة: {} مللي ث لكل إطار
 
 # Motohoras / engine hours
 Motohoras	Engine hours

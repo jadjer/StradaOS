@@ -93,7 +93,7 @@ Quitar la foto	Foto entfernen
 Elegir foto	Foto wählen
 Foto del vehículo	Fahrzeugfoto
 ¿De dónde sacamos la foto?	Woher nehmen wir das Foto?
-Consejo: usa una foto del carro de lado o de frente con fondo liso (blanco, gris o cielo). El fondo se quita solo.	Tipp: Nimm ein Foto des Autos von der Seite oder von vorn vor einfarbigem Hintergrund (weiß, grau oder Himmel). Der Hintergrund wird automatisch entfernt.
+Consejo: usa una foto del carro de lado o de frente. Se usa tal cual, así que se ve mejor recortada (PNG sin fondo) o con un fondo liso.	Tipp: Nimm ein Foto des Autos von der Seite oder von vorn. Es wird so verwendet, wie es ist – am besten freigestellt (PNG ohne Hintergrund) oder vor einfarbigem Hintergrund.
 Memoria / USB	Speicher / USB
 Galería	Galerie
 Elige la foto	Wähle das Foto
@@ -1931,7 +1931,6 @@ Se guarda en StradaDiag/caratulas.txt	Gespeichert in StradaDiag/caratulas.txt
 # mapa: navegar hasta aquí y posición del carro (#68)
 Navegar hasta aquí	Hierhin navigieren
 Posición del carro	Position des Autos
-Abajo: al navegar ves más camino por delante (con el mapa según tu dirección)	Unten: beim Navigieren mehr Straße voraus sehen (mit der Karte in Fahrtrichtung)
 Centro	Mitte
 Abajo	Unten
 # 2.38: bienvenida (#80, #48) y exportar la app Bluetooth de fábrica (#79)
@@ -1999,6 +1998,351 @@ Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemo
 Descarga oficial	Offizieller Download
 StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página	StradaOS ist kostenlos. Lade es nur von GitHub oder von unserer Website herunter
 StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:	StradaOS ist kostenlos und wird nicht verkauft. Die einzigen offiziellen Quellen sind GitHub (github.com/lordnordic-debug/StradaOS) und unsere Website:
+# 2.42 (Bloque 28): opciones según el tema, Personalización y Ajustes en grupos
+Con {} el reproductor va sobre el mapa	Bei {} liegt der Player auf der Karte
+Con {} las tarjetas tienen un lugar fijo	Bei {} haben die Karten einen festen Platz
+{} siempre muestra tu vehículo	{} zeigt immer dein Fahrzeug
+{} no tiene tarjeta del vehículo	{} hat keine Fahrzeugkarte
+{} tiene su propio velocímetro	{} hat einen eigenen Tacho
+Con {} se navega con «Ir a…» del mapa	Bei {} navigierst du mit „Ziel…“ auf der Karte
+La barra de {} no tiene espacio para los nombres	Die Leiste von {} hat keinen Platz für Namen
+{} tiene su propia tarjeta de mantenimientos	{} hat eine eigene Wartungskarte
+Tema en uso: {}	Aktives Design: {}
+Las opciones atenuadas no cambian nada con este tema. Vuelven a funcionar si cambias de tema.	Abgeblendete Optionen ändern bei diesem Design nichts. Sie funktionieren wieder, wenn du das Design wechselst.
+Cambiar tema	Design wechseln
+Con un tema premium, la barra se ve o se oculta. El lado está aquí debajo si el tema lo permite	Bei einem Premium-Design wird die Leiste angezeigt oder ausgeblendet. Die Seite steht darunter, wenn das Design es erlaubt
+Visible	Sichtbar
+Lado de la barra	Seite der Leiste
+Del lado del conductor (volante a la derecha: Derecha)	Auf der Fahrerseite (Rechtslenker: Rechts)
+Con {}, Muy grande y Enorme se ven como Grande	Bei {} sehen Sehr groß und Riesig wie Groß aus
+Botones del mapa	Kartentasten
+Ajustes de {}	Einstellungen von {}
+Pantalla	Anzeige
+Tu carro	Dein Auto
+Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de StradaOS siguen siendo gratis.	Aurora und Cobalto sind kostenlos. Die anderen werden mit einer Spende von 5 USD freigeschaltet, oder 8 USD für zwei Designs. Alle Funktionen von StradaOS bleiben kostenlos.
+Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de StradaOS siguen siendo gratis.	Aurora und Cobalto sind kostenlos. Die anderen werden mit einer Spende freigeschaltet. Alle Funktionen von StradaOS bleiben kostenlos.
+Quitar	Entfernen
+Ver más	Mehr
+Vista del mapa	Kartenansicht
+3D: el mapa se inclina y ves más camino por delante (mejor con «Según tu dirección»). Si la pantalla va lenta, vuelve a 2D	3D: Die Karte kippt nach hinten und du siehst mehr Straße voraus (am besten mit «Fahrtrichtung»). Wird der Bildschirm langsam, zurück zu 2D
+Nombre de la calle	Straßenname
+Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map; si no, se pregunta por internet	Unter dem Auto, wie bei Waze. Mit der Offline-Karte kommt er aus der .map-Datei, sonst wird er online abgefragt
+Mapa en 3D (inclinado) y nombre de la calle	3D-Karte (geneigt) und Straßenname
+nombre de la calle desde el mapa sin conexión	Straßenname aus der Offline-Karte
+nombre de la calle por internet (Photon)	Straßenname online (Photon)
+# 2.44: pantalla del celular (StradaOS Link)
+Pantalla del celular	Handybildschirm
+Ampliar	Vergrößern
+Ajustes de la pantalla del celular	Einstellungen Handybildschirm
+Apagada en Ajustes → Conexión	Aus unter Einstellungen → Verbindung
+Buscando celulares en la red…	Suche nach Handys im Netzwerk…
+Esta pantalla: %s	Dieser Bildschirm: %s
+Mira y usa tu celular aquí: mapas, música o la app que quieras	Sieh und nutze dein Handy hier: Karten, Musik oder jede App
+Sin red: conecta la pantalla al Wi-Fi	Kein Netzwerk: verbinde den Bildschirm mit WLAN
+iPhone: por ahora no. Con iPhone usa CarPlay (adaptador); con Android también puedes usar Android Auto.	iPhone: vorerst nicht. Mit iPhone nutze CarPlay (Adapter); mit Android geht auch Android Auto.
+Instala StradaOS Link	Installiere StradaOS Link
+En tu celular Android (5 o más nuevo): escanea el código o entra a la página de StradaOS.	Auf deinem Android-Handy (5 oder neuer): scanne den Code oder öffne die StradaOS-Seite.
+Conecta los dos a la misma red	Verbinde beide mit demselben Netzwerk
+Lo más fácil: la pantalla se conecta al punto de acceso (hotspot) del celular.	Am einfachsten: der Bildschirm verbindet sich mit dem Hotspot des Handys.
+Toca «Transmitir» en el celular	Tippe auf dem Handy auf „Übertragen“
+Android te pide permiso cada vez. El sonido sigue por el Bluetooth del carro.	Android fragt jedes Mal nach der Erlaubnis. Der Ton läuft weiter über das Bluetooth des Autos.
+Versión de StradaOS Link distinta: actualiza las dos apps	Andere StradaOS-Link-Version: aktualisiere beide Apps
+Esa app no es StradaOS Link oficial	Diese App ist nicht das offizielle StradaOS Link
+Mira tu celular Android aquí con la app StradaOS Link, por Wi-Fi	Sieh dein Android-Handy hier mit der App StradaOS Link, über WLAN
+Abrir el panel del celular	Handy-Panel öffnen
+También con la pestaña del borde o un botón «Celular» en la barra	Auch über den Randreiter oder eine Taste „Handy“ in der Leiste
+Del lado contrario al panel del vehículo	Auf der dem Fahrzeug-Panel gegenüberliegenden Seite
+Dirección de esta pantalla	Adresse dieses Bildschirms
+Por si el celular no la encuentra solo: escríbela en StradaOS Link	Falls das Handy ihn nicht selbst findet: in StradaOS Link eintippen
+Sin red	Kein Netzwerk
+Descargar StradaOS Link	StradaOS Link herunterladen
+La app gratis para el celular (Android 5 o más nuevo)	Die kostenlose App fürs Handy (Android 5 oder neuer)
+Instala StradaOS Link en tu celular Android para ver su pantalla aquí.	Installiere StradaOS Link auf deinem Android-Handy, um seinen Bildschirm hier zu sehen.
+Celular conectado: ábrelo con la pestaña del borde	Handy verbunden: öffne es über den Randreiter
+Enciende «Pantalla del celular» para usar StradaOS Link	Schalte „Handybildschirm“ ein, um StradaOS Link zu nutzen
+Tarjetas junto al celular	Karten neben dem Handy
+Clima, velocidad y accesos directos al lado del video	Wetter, Geschwindigkeit und Verknüpfungen neben dem Video
+Pasar el sonido al Bluetooth	Ton auf Bluetooth umschalten
+Al conectar el celular abre un momento «Audio Bluetooth» para que el sonido salga por el carro	Beim Verbinden des Handys wird kurz „Bluetooth-Audio“ geöffnet, damit der Ton über das Auto läuft
+Mientras manejas, usa la pantalla del celular solo para mapas, música y llamadas. No veas videos ni juegues: es peligroso y en muchos países está prohibido.	Nutze den Handybildschirm während der Fahrt nur für Karten, Musik und Anrufe. Schau keine Videos und spiele nicht: Das ist gefährlich und in vielen Ländern verboten.
+Atrás	Zurück
+Inicio	Startseite
+Recientes	Letzte Apps
+Actualiza StradaOS Link para tocar el celular desde aquí	Aktualisiere StradaOS Link, um das Handy von hier aus zu bedienen
+Tu celular necesita Android 7 o más nuevo para tocarlo desde aquí	Dein Handy braucht Android 7 oder neuer, um von hier aus bedient zu werden
+Para tocar el celular desde aquí, activa el control táctil en StradaOS Link	Um das Handy von hier aus zu bedienen, schalte in StradaOS Link die Touch-Steuerung ein
+Girar el celular	Handy drehen
+Para girar el celular desde aquí, permite «Mostrar sobre otras apps» en StradaOS Link	Um das Handy von hier aus zu drehen, erlaube in StradaOS Link „Über anderen Apps einblenden“
+Celular en horizontal: las apps que solo funcionan en vertical pueden verse raras	Handy im Querformat: Apps, die nur im Hochformat funktionieren, können seltsam aussehen
+Celular como estaba	Handy wie vorher
+Sin celular	Kein Handy
+Fondo de Mirage Glass	Hintergrund von Mirage Glass
+Se ve detrás del vidrio. Elige uno incluido o una imagen tuya.	Er erscheint hinter dem Glas. Wähle einen mitgelieferten oder ein eigenes Bild.
+Líquido	Flüssig
+Boreal	Nordlicht
+Océano	Ozean
+Dunas	Dünen
+Neón	Neon
+Bosque	Wald
+Tu imagen	Dein Bild
+Memoria o USB	Speicher oder USB
+Elegir imagen…	Bild wählen…
+Vidrio	Glas
+Suave	Leicht
+Fuerte	Stark
+Oscurecer el fondo	Hintergrund abdunkeln
+Un poco	Etwas
+Fondo	Hintergrund
+Detrás del vidrio. También tocando sostenido un espacio libre del inicio	Hinter dem Glas. Auch durch langes Drücken auf eine freie Stelle des Startbildschirms
+Ventana del celular	Handy-Fenster
+Sin celular conectado muestra el mapa en vivo	Ohne verbundenes Handy zeigt es die Live-Karte
+Con {} la ventana muestra el mapa o tu celular	Bei {} zeigt das Fenster die Karte oder dein Handy
+Máx	Max
+Mín	Min
+Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de StradaOS Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.	Glaskarten über dem Hintergrund deiner Wahl (9 mitgeliefert oder ein eigenes Bild). Das Handy-Fenster von StradaOS Link sitzt an einer Seite und zeigt ohne Handy die Live-Karte. Uhrzeit, Wetter, der Tacho in seinen drei Stilen und der Player mit dem Cover hinter dem Glas. Lange auf eine freie Stelle des Hintergrunds drücken, um ihn zu ändern.
+Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de StradaOS siguen siendo gratis.	Aurora und Cobalto sind kostenlos. Die anderen kaufst du einmalig bei Google Play. Alle Funktionen von StradaOS bleiben kostenlos.
+StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página	StradaOS ist kostenlos. Lade es nur von Google Play, GitHub oder unserer Website herunter
+Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:	Die einzigen offiziellen Quellen für StradaOS sind Google Play, GitHub (github.com/lordnordic-debug/StradaOS) und unsere Website. Das ist StradaOS bei Google Play:
+Si te gusta usar StradaOS, dale una estrella en GitHub.	Wenn dir StradaOS gefällt, gib ihm einen Stern auf GitHub.
+Para instalarlo, abre «{}» con el administrador de archivos de la pantalla.	Zum Installieren öffne „{}“ mit dem Dateimanager des Bildschirms.
+Agregar carpeta…	Ordner hinzufügen…
+Elige la carpeta de tus videos (en la memoria o en una USB) en Ajustes → Mapa y clima → Carpeta de videos.	Wähle den Ordner mit deinen Videos (im Speicher oder auf einem USB-Stick) unter Einstellungen → Karte & Wetter → Videoordner.
+Toca para elegir la carpeta de tus videos (en la memoria o en una USB)	Tippen, um den Ordner mit deinen Videos zu wählen (im Speicher oder auf einem USB-Stick)
+No se pudo abrir la carpeta	Der Ordner konnte nicht geöffnet werden
+Restaurar compras de Google Play	Google-Play-Käufe wiederherstellen
+Tu pago está pendiente. Cuando Google lo confirme, el tema se desbloquea solo.	Deine Zahlung ist ausstehend. Sobald Google sie bestätigt, wird das Design automatisch freigeschaltet.
+Revisar ahora	Jetzt prüfen
+Conectando con Google Play…	Verbindung zu Google Play…
+Compra {} una sola vez con Google Play. Es tuyo para siempre en todas las pantallas y celulares con tu cuenta de Google.	Kaufe {} einmalig über Google Play. Es gehört dir für immer auf allen Bildschirmen und Handys mit deinem Google-Konto.
+Todas las funciones de StradaOS siguen siendo gratis.	Alle Funktionen von StradaOS bleiben kostenlos.
+Comprar · {}	Kaufen · {}
+Comprar	Kaufen
+Restaurar compras	Käufe wiederherstellen
+Pago pendiente	Zahlung ausstehend
+{} es tuyo. Gracias por apoyar StradaOS.	{} gehört dir. Danke, dass du StradaOS unterstützt.
+Buscando tus compras en Google Play…	Suche deine Käufe bei Google Play…
+No encontramos temas comprados con esta cuenta de Google.	Mit diesem Google-Konto wurden keine Designs gekauft.
+Listo: tienes 1 tema comprado.	Fertig: Du hast 1 Design gekauft.
+Listo: tienes {} temas comprados.	Fertig: Du hast {} Designs gekauft.
+Este tema todavía no está a la venta en Google Play. Inténtalo más tarde.	Dieses Design ist noch nicht bei Google Play erhältlich. Versuche es später erneut.
+No hay conexión con Google Play. Revisa el internet e inténtalo de nuevo.	Keine Verbindung zu Google Play. Prüfe das Internet und versuche es erneut.
+Google Play no está disponible en este dispositivo o en esta cuenta. Abre Play Store, inicia sesión y vuelve a intentarlo.	Google Play ist auf diesem Gerät oder Konto nicht verfügbar. Öffne den Play Store, melde dich an und versuche es erneut.
+Google Play no pudo completar la compra. Inténtalo de nuevo; no se te cobró nada.	Google Play konnte den Kauf nicht abschließen. Versuche es erneut; dir wurde nichts berechnet.
+Detalle	Details
+En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play.	Auf deinem Android-Handy (5 oder neuer): scanne den Code oder suche die App bei Google Play.
+Quitar una carpeta…	Ordner entfernen…
+StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.	StradaOS sieht die Videos in diesem Ordner nicht mehr. Die Videos werden nicht gelöscht.
+Esta pantalla no trae Android Auto integrado.\n\nInstala la app «Open Headunit»: está en Google Play y también gratis en su página de GitHub. Luego conecta el celular por cable USB.	Dieser Bildschirm hat kein eingebautes Android Auto.\n\nInstalliere die App „Open Headunit“: Sie ist bei Google Play und auch kostenlos auf ihrer GitHub-Seite. Verbinde dann das Handy per USB-Kabel.
+Ver la página	Seite ansehen
+Descárgala e instálala en esta pantalla.	Lade sie herunter und installiere sie auf diesem Bildschirm.
+Guarda información de las apps de audio en la carpeta Download	Speichert Informationen über die Audio-Apps im Ordner Download
+Cada vez que cambias algo se actualiza una copia en la carpeta Download/StradaOS	Bei jeder Änderung wird eine Kopie im Ordner Download/StradaOS aktualisiert
+Estado de la luz del motor y monitores	Status der Motorkontrollleuchte und Monitore
+Estado del sistema de combustible	Status des Kraftstoffsystems
+Carga del motor (%)	Motorlast (%)
+Temperatura del refrigerante (°C)	Kühlmitteltemperatur (°C)
+Corrección corta de mezcla, banco 1 (%)	Kurzzeit-Gemischkorrektur, Bank 1 (%)
+Corrección larga de mezcla, banco 1 (%)	Langzeit-Gemischkorrektur, Bank 1 (%)
+Corrección corta de mezcla, banco 2 (%)	Kurzzeit-Gemischkorrektur, Bank 2 (%)
+Corrección larga de mezcla, banco 2 (%)	Langzeit-Gemischkorrektur, Bank 2 (%)
+Presión de combustible (kPa)	Kraftstoffdruck (kPa)
+Presión del múltiple de admisión MAP (kPa)	Saugrohrdruck MAP (kPa)
+Velocidad (km/h)	Geschwindigkeit (km/h)
+Avance del encendido (°)	Zündzeitpunkt (°)
+Temperatura del aire de admisión (°C)	Ansauglufttemperatur (°C)
+Flujo de aire MAF (g/s)	Luftmasse MAF (g/s)
+Posición del acelerador (%)	Drosselklappenstellung (%)
+Sensores de oxígeno presentes	Vorhandene Lambdasonden
+Sensor de oxígeno 1 (banco 1)	Lambdasonde 1 (Bank 1)
+Sensor de oxígeno 2 (banco 1)	Lambdasonde 2 (Bank 1)
+Sensor de oxígeno 3	Lambdasonde 3
+Sensor de oxígeno 4	Lambdasonde 4
+Norma OBD del vehículo	OBD-Norm des Fahrzeugs
+Tiempo desde el arranque (s)	Zeit seit Motorstart (s)
+Distancia con la luz del motor encendida (km)	Strecke mit leuchtender Motorkontrollleuchte (km)
+Presión del riel de combustible (kPa)	Kraftstoffverteilerdruck (kPa)
+Sensor de oxígeno de banda ancha 1	Breitband-Lambdasonde 1
+EGR comandada (%)	Angeforderte AGR (%)
+Purga EVAP comandada (%)	Angeforderte EVAP-Spülung (%)
+Nivel de combustible (%)	Kraftstoffstand (%)
+Arranques desde que se borraron los códigos	Starts seit dem Löschen der Codes
+Distancia desde que se borraron los códigos (km)	Strecke seit dem Löschen der Codes (km)
+Presión de vapor EVAP (Pa)	EVAP-Dampfdruck (Pa)
+Presión barométrica (kPa)	Luftdruck (kPa)
+Sensor de oxígeno de banda ancha 1 (corriente)	Breitband-Lambdasonde 1 (Strom)
+Temperatura del catalizador, banco 1 (°C)	Katalysatortemperatur, Bank 1 (°C)
+Temperatura del catalizador, banco 1 sensor 2 (°C)	Katalysatortemperatur, Bank 1 Sensor 2 (°C)
+Estado de los monitores en este ciclo	Monitorstatus in diesem Fahrzyklus
+Voltaje del computador (V)	Steuergerätespannung (V)
+Carga absoluta (%)	Absolute Last (%)
+Relación aire/combustible comandada	Angefordertes Luft-Kraftstoff-Verhältnis
+Posición relativa del acelerador (%)	Relative Drosselklappenstellung (%)
+Temperatura exterior (°C)	Außentemperatur (°C)
+Posición absoluta del acelerador B (%)	Absolute Drosselklappenstellung B (%)
+Posición del pedal D (%)	Pedalstellung D (%)
+Posición del pedal E (%)	Pedalstellung E (%)
+Acelerador comandado (%)	Angeforderte Drosselklappe (%)
+Tiempo con la luz del motor encendida (min)	Zeit mit leuchtender Motorkontrollleuchte (min)
+Tiempo desde que se borraron los códigos (min)	Zeit seit dem Löschen der Codes (min)
+Tipo de combustible	Kraftstoffart
+Porcentaje de etanol (%)	Ethanolanteil (%)
+Corrección corta de la sonda O2 secundaria, banco 1 (%)	Kurzzeitkorrektur der sekundären O2-Sonde, Bank 1 (%)
+Corrección larga de la sonda O2 secundaria, banco 1 (%)	Langzeitkorrektur der sekundären O2-Sonde, Bank 1 (%)
+Posición relativa del pedal (%)	Relative Pedalstellung (%)
+Batería híbrida (%)	Hybridbatterie (%)
+Temperatura del aceite del motor (°C)	Motoröltemperatur (°C)
+Avance de inyección (°)	Einspritzzeitpunkt (°)
+Consumo de combustible (L/h)	Kraftstoffverbrauch (L/h)
+Torque pedido (%)	Angefordertes Drehmoment (%)
+Torque real (%)	Tatsächliches Drehmoment (%)
+Torque de referencia (Nm)	Referenzdrehmoment (Nm)
+Odómetro (km)	Kilometerstand (km)
+%d códigos	%d Codes
+lazo abierto (motor frío)	offener Regelkreis (kalter Motor)
+lazo cerrado (normal)	geschlossener Regelkreis (normal)
+lazo abierto (carga o freno motor)	offener Regelkreis (Last oder Motorbremse)
+lazo abierto por falla	offener Regelkreis wegen Fehler
+lazo cerrado con falla de sensor	geschlossener Regelkreis mit Sensorfehler
+OBD y OBD-II	OBD und OBD-II
+EOBD (Europa)	EOBD (Europa)
+EOBD y OBD-II	EOBD und OBD-II
+EOBD, OBD y OBD-II	EOBD, OBD und OBD-II
+JOBD (Japón)	JOBD (Japan)
+tipo	Typ
+Informe OBD-II de StradaOS	OBD-II-Bericht von StradaOS
+Voltaje en el conector	Spannung am Stecker
+el auto no lo entrega	das Auto liefert es nicht
+Datos estándar que entrega el auto (modo 01)	Standarddaten, die das Auto liefert (Modus 01)
+sin respuesta	keine Antwort
+%d datos estándar.	%d Standarddaten.
+Monitores de emisiones (✓ listo, ✗ incompleto)	Abgasmonitore (✓ bereit, ✗ unvollständig)
+Información (modo 09)	Informationen (Modus 09)
+PIDs disponibles	Verfügbare PIDs
+Calibración	Kalibrierung
+Nombre del computador	Name des Steuergeräts
+Datos propios de la marca (crudos)	Herstellerspezifische Daten (roh)
+Para encontrar un dato (por ejemplo la temperatura del aceite de la caja), compara estos bytes con lo que muestra Torque.	Um einen Wert zu finden (zum Beispiel die Getriebeöltemperatur), vergleiche diese Bytes mit der Anzeige von Torque.
+(El auto no usa CAN: estas lecturas no se prueban en este protocolo.)	(Das Auto nutzt kein CAN: Diese Abfragen werden bei diesem Protokoll nicht versucht.)
+motor	Motor
+caja automática	Automatikgetriebe
+Falta el permiso «Mostrar sobre otras apps»: toca para darlo	Die Berechtigung „Über anderen Apps einblenden“ fehlt: tippen, um sie zu erteilen
+Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»	Für Bildschirme, die immer im Werksmenü starten. Ab Android 10 wird „Über anderen Apps einblenden“ benötigt
+Para pantallas que siempre arrancan en su menú de fábrica	Für Bildschirme, die immer im Werksmenü starten
+Volver a StradaOS al tocar Inicio	Bei Home zu StradaOS zurück
+Falta activar la Accesibilidad de StradaOS: toca para abrirla	Die Bedienungshilfe von StradaOS ist noch aus: tippen, um sie zu öffnen
+Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS	Für Bildschirme, die zum Werksmenü zurückkehren, obwohl StradaOS der Launcher ist. Nutzt die Bedienungshilfe von StradaOS
+Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.	Seit Android 10 kann sich eine App beim Einschalten nur selbst öffnen, wenn sie die Berechtigung „Über anderen Apps einblenden“ hat. StradaOS nutzt sie nur dafür.\n\nSuche im Fenster, das sich öffnet, StradaOS und schalte es ein.
+Abrir el ajuste	Einstellung öffnen
+Esta pantalla no tiene ese ajuste	Dieser Bildschirm hat diese Einstellung nicht
+Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.	Manche Bildschirme öffnen beim Einschalten oder bei Home ihr Werksmenü, obwohl StradaOS der Launcher ist. Damit kehrt StradaOS von selbst zurück, wenn dieses Menü erscheint.\n\nDafür verlangt Android, die Bedienungshilfe von StradaOS („Android-Auto-Albumcover“) einzuschalten. Sie liest nicht, was du tippst, und speichert oder sendet nichts. Ins Werksmenü: Einstellungen → System → Werks-Launcher öffnen.
+Abrir Accesibilidad	Bedienungshilfen öffnen
+Pantalla TW (com.tw.bt): no aplica	TW-Bildschirm (com.tw.bt): nicht zutreffend
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}	TW-Bildschirm (com.tw.bt): Anfragen {} · Meldungen {}
+Pantalla TW (com.tw.bt): pedidos {} · avisos {}, el último hace {} s: {}	TW-Bildschirm (com.tw.bt): Anfragen {} · Meldungen {}, die letzte vor {} s: {}
+botones por el servicio del equipo: {}	Tasten über den Dienst des Geräts: {}
+no disponible	nicht verfügbar
+sin permiso	keine Berechtigung
+TW: botón {} por el servicio del equipo	TW: Taste {} über den Dienst des Geräts
+siguiente	weiter
+anterior	zurück
+play/pausa	Wiedergabe/Pause
+Inicio: apareció {} y se volvió a StradaOS	Home: {} erschien und StradaOS kam zurück
+luz encendida	Leuchte an
+luz apagada	Leuchte aus
+1 código	1 Code
+Abajo: ves más camino por delante, con o sin ruta (con el mapa según tu dirección)	Unten: mehr Straße voraus sehen, mit oder ohne Route (Karte in Fahrtrichtung)
+Satélites: el GPS no ha informado ninguno	Satelliten: das GPS hat noch keine gemeldet
+Satélites: {} a la vista · {} en uso	Satelliten: {} sichtbar · {} genutzt
+Satélites: {} a la vista · {} en uso (hace {} s)	Satelliten: {} sichtbar · {} genutzt (vor {} s)
+Alerta de velocidad	Geschwindigkeitswarnung
+Aviso rojo en la pantalla al llegar a esta velocidad, con o sin ruta	Rote Warnung auf dem Bildschirm, wenn du diese Geschwindigkeit erreichst, mit oder ohne Route
+Sonido de la alerta	Warnton
+Un pitido al pasarla y cada 15 s mientras sigas por encima	Ein Piepton beim Überschreiten und alle 15 s, solange du darüber bleibst
+Más de {}	Über {}
+Límites y alertas de vía	Tempolimits und Straßenwarnungen
+Límite de velocidad de la vía	Tempolimit der Straße
+La señal con el límite de la calle por donde vas, con o sin ruta. Los datos son de OpenStreetMap y necesitan internet la primera vez que pasas por un camino; si la vía no tiene el límite cargado, no sale	Das Schild mit dem Tempolimit der Straße, auf der du fährst, mit oder ohne Route. Die Daten stammen aus OpenStreetMap und brauchen beim ersten Befahren einer Strecke Internet; ist für die Straße kein Limit eingetragen, erscheint nichts
+Sonido al pasarte del límite	Ton beim Überschreiten
+La señal se pone roja al pasarte	Das Schild wird rot, wenn du zu schnell bist
+Sin sonido	Kein Ton
+Un pitido	Ein Piepton
+Un pitido y luego repetido	Ein Piepton, dann wiederholt
+Pitido repetido desde	Wiederholter Piepton ab
+Cada 5 s mientras vayas así de rápido por encima del límite	Alle 5 s, solange du so weit über dem Limit bist
+Alertas de vía	Straßenwarnungen
+Un aviso antes de llegar a radares, pasos de tren y otros puntos de la vía, con o sin ruta (OpenStreetMap, con internet)	Eine Warnung vor Blitzern, Bahnübergängen und anderen Punkten auf der Straße, mit oder ohne Route (OpenStreetMap, mit Internet)
+Radares de velocidad	Blitzer
+Pasos a nivel (tren)	Bahnübergänge
+Reductores de velocidad	Bodenwellen
+Peajes	Mautstellen
+Túneles	Tunnel
+Solo cuando vas a más de 25 km/h	Nur wenn du schneller als 25 km/h fährst
+Solo cuando vas a más de 15 mph	Nur wenn du schneller als 15 mph fährst
+Cómo avisar	Wie warnen
+El aviso siempre sale en la pantalla	Die Warnung erscheint immer auf dem Bildschirm
+Solo en la pantalla	Nur auf dem Bildschirm
+Con un pitido	Mit Piepton
+Con voz	Mit Sprache
+Cuándo avisar	Wann warnen
+Según tu velocidad: unos segundos antes de llegar	Je nach Tempo: ein paar Sekunden vor der Stelle
+Antes	Früher
+Vías guardadas	Gespeicherte Straßen
+Para usarlas sin internet. Toca para borrarlas	Zur Nutzung ohne Internet. Tippen zum Löschen
+1 zona	1 Gebiet
+{} zonas	{} Gebiete
+Radar de velocidad	Blitzer
+Paso a nivel	Bahnübergang
+Reductor de velocidad	Bodenwelle
+Peaje	Mautstelle
+Túnel	Tunnel
+Paso a nivel adelante	Bahnübergang voraus
+Reductor de velocidad adelante	Bodenwelle voraus
+Peaje adelante	Mautstelle voraus
+Túnel adelante	Tunnel voraus
+# 2.49
+Calles que cruzan	Querstraßen
+Globos con el nombre de las calles que vas a cruzar, como en Google Maps. Salen del archivo .map o, sin él, de OpenStreetMap por internet	Schilder mit den Namen der Straßen, die du gleich kreuzt, wie in Google Maps. Sie kommen aus der .map-Datei oder, ohne sie, über das Internet von OpenStreetMap
+Usar el mapa de internet si hay conexión	Internetkarte verwenden, wenn verbunden
+El archivo .map queda de respaldo para cuando no hay internet. Apagado: dentro del área del archivo se usa siempre el archivo	Die .map-Datei bleibt als Reserve für Fahrten ohne Internet. Aus: Im Bereich der Datei wird immer die Datei verwendet
+# 2.49 r2
+Alejar con la velocidad	Mit Geschwindigkeit herauszoomen
+Automático: en mapas pequeños o en 3D se aleja poco y solo en carretera. Siempre: como antes. Nunca: el mapa queda cerca	Automatisch: Auf kleinen Karten oder in 3D wird wenig und nur auf der Landstraße herausgezoomt. Immer: wie bisher. Nie: Die Karte bleibt nah
+Siempre	Immer
+Nunca	Nie
+Música de la pantalla	Musik des Geräts
+# 2.49 r3
+Cómo suenan los pitidos	Wie die Pieptöne klingen
+Como la navegación: baja la música o la radio un momento y luego sigue. Si no oyes el pitido o la radio se calla, prueba la otra	Wie die Navigation: Musik oder Radio werden kurz leiser und laufen dann weiter. Wenn du den Piepton nicht hörst oder das Radio verstummt, probiere die andere Option
+Como la navegación	Wie die Navigation
+Como notificación (antes)	Wie eine Benachrichtigung (bisher)
+Probar el pitido	Piepton testen
+Suena como al pasarte del límite	Klingt wie beim Überschreiten des Limits
+Estilo del mapa de día	Kartenstil am Tag
+Cuando el mapa está claro. Limpio: casi sin colores. Contraste: calles y nombres más marcados	Wenn die Karte hell ist. Klar: fast ohne Farben. Kontrast: deutlichere Straßen und Namen
+Estilo del mapa de noche	Kartenstil bei Nacht
+Cuando el mapa está oscuro. Medianoche: casi negro, sin brillos. Contraste: calles y nombres más marcados	Wenn die Karte dunkel ist. Mitternacht: fast schwarz, ohne Blendung. Kontrast: deutlichere Straßen und Namen
+Limpio	Klar
+Medianoche	Mitternacht
+Contraste	Kontrast
+Quitar la alerta	Warnung ausblenden
+Se quita sola (y deja de pitar) tras este tiempo por encima; vuelve si bajas y la pasas otra vez	Sie verschwindet von selbst (und piept nicht mehr), wenn du so lange darüber bist; sie kommt wieder, wenn du langsamer wirst und sie erneut überschreitest
+No, mientras sigas por encima	Nein, solange du darüber bist
+A los 30 s	Nach 30 s
+Al minuto	Nach 1 Minute
+Cobalto con tu color de acento	Cobalto mit deiner Akzentfarbe
+El brillo, el vidrio de las tarjetas y la barra toman este color en vez del azul	Leuchten, Kartenglas und Leiste nehmen diese Farbe statt Blau an
+Sonido del saludo	Ton der Begrüßung
+Si el saludo no suena, prueba «Como la navegación» y toca «Ver la bienvenida»	Wenn die Begrüßung nicht zu hören ist, probiere „Wie die Navigation“ und tippe auf „Begrüßung ansehen“
+Última vez: {}	Letztes Mal: {}
+empezó	gestartet
+terminó	beendet
+error del motor de voz	Fehler der Sprachausgabe
+enviada al motor de voz, sin respuesta	an die Sprachausgabe gesendet, keine Antwort
+Como la música	Wie Musik
+Bluetooth con la misma canción de otra fuente: {}	Bluetooth mit demselben Lied wie eine andere Quelle: {}
+Nombres siempre al derecho	Namen immer aufrecht
+Calles, barrios y lugares se leen derechos al girar o inclinar el mapa. Si la pantalla va lenta, apágalo	Straßen, Viertel und Orte bleiben lesbar, wenn sich die Karte dreht oder neigt. Wird der Bildschirm langsam, schalte es aus
+Nombres al derecho: {} ms por cuadro	Aufrechte Namen: {} ms pro Bild
 
 # Motohoras
 Motohoras	Betriebsstunden
