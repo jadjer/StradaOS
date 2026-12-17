@@ -2437,6 +2437,7 @@ Para poder moverla y esconderla, cierra la app del mapa en Recientes y ábrela o
 Motohoras	Betriebsstunden
 Motohoras acumuladas	Angesammelte Betriebsstunden
 Con OBD: solo con el motor en marcha. Sin OBD: mientras la pantalla está encendida	Mit OBD: nur bei laufendem Motor. Ohne OBD: solange der Bildschirm an ist
+Con el motor en marcha (OBD) o con la pantalla encendida	Bei laufendem Motor (OBD) oder bei eingeschaltetem Bildschirm
 Contando con el escáner OBD (motor en marcha)	Zählt mit OBD-Scanner (Motor läuft)
 Escáner conectado: motor apagado	Scanner verbunden: Motor aus
 Contando por pantalla encendida (sin OBD en vivo)	Zählt bei eingeschaltetem Bildschirm (kein Live-OBD)

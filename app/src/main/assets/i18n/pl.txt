@@ -2416,6 +2416,7 @@ Para poder moverla y esconderla, cierra la app del mapa en Recientes y ábrela o
 Motohoras	Engine hours
 Motohoras acumuladas	Accumulated engine hours
 Con OBD: solo con el motor en marcha. Sin OBD: mientras la pantalla está encendida	With OBD: only while the engine is running. Without OBD: while the screen is on
+Con el motor en marcha (OBD) o con la pantalla encendida	Przy pracującym silniku (OBD) lub przy włączonym ekranie
 Contando con el escáner OBD (motor en marcha)	Counting with the OBD scanner (engine running)
 Escáner conectado: motor apagado	Scanner connected: engine off
 Contando por pantalla encendida (sin OBD en vivo)	Counting by screen on (no live OBD)

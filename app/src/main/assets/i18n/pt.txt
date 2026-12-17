@@ -2440,6 +2440,7 @@ Para poder moverla y esconderla, cierra la app del mapa en Recientes y ábrela o
 Motohoras	Horas de motor
 Motohoras acumuladas	Horas de motor acumuladas
 Con OBD: solo con el motor en marcha. Sin OBD: mientras la pantalla está encendida	Com OBD: só com o motor ligado. Sem OBD: enquanto a tela estiver ligada
+Con el motor en marcha (OBD) o con la pantalla encendida	Com o motor em marcha (OBD) ou com a tela ligada
 Contando con el escáner OBD (motor en marcha)	Contando com o scanner OBD (motor ligado)
 Escáner conectado: motor apagado	Scanner conectado: motor desligado
 Contando por pantalla encendida (sin OBD en vivo)	Contando pela tela ligada (sem OBD ao vivo)
